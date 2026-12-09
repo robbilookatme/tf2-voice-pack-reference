@@ -8418,6 +8418,7 @@
         "events": [
             "spy.negativevocalization01",
             "spy_taunt_tailore_terminal_a2_01",
+            "spy_taunt_the_easy_breeze_yawn",
             "spy_taunt_tuefort_tango_outro_b",
             "taunt_burstchester_spy_01"
         ],
@@ -8425,6 +8426,7 @@
             "PlayerLostPointSpy",
             "PlayerNegativeSpy",
             "Taunt: Burstchester",
+            "Taunt: No Sweat!",
             "Taunt: Tailored Terminal",
             "Taunt: Teufort Tango"
         ],
@@ -8435,6 +8437,7 @@
         "scenes": [
             "scenes/player/spy/low/792.vcd",
             "scenes/workshop/player/spy/low/taunt_burstchester.vcd",
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_tuefort_tango_outro.vcd",
             "scenes/workshop/player/spy/low/taunttailored_terminal_a2.vcd"
         ],
@@ -16111,11 +16114,16 @@
         "base_name": "spy_quest_complete_easy_02",
         "criteria": [],
         "events": [
+            "spy_taunt_the_easy_breeze",
             "toughbreak_win_contract_spy"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: No Sweat!"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd"
+        ],
         "state": "used",
         "transcript": "Too easy!"
     },
@@ -16123,11 +16131,16 @@
         "base_name": "spy_quest_complete_easy_03",
         "criteria": [],
         "events": [
+            "spy_taunt_the_easy_breeze",
             "toughbreak_win_contract_spy"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: No Sweat!"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd"
+        ],
         "state": "used",
         "transcript": "For someone else, that might have been a challenge!"
     },
@@ -16159,11 +16172,16 @@
         "base_name": "spy_quest_complete_easy_07",
         "criteria": [],
         "events": [
+            "spy_taunt_the_easy_breeze",
             "toughbreak_win_contract_spy"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: No Sweat!"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd"
+        ],
         "state": "used",
         "transcript": "Another day, another back with a gaping stab wound!"
     },

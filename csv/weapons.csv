@@ -875,20 +875,20 @@ Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,boxing_gloves_swing1,,Events:,"['bostonbasher.swing', 'demo_taunt_forehead_slice_boxing_gloves_swing1', 'evictionnotice.swing', 'scout_taunt_the_homerunners_hobby_boxing_gloves_swing1', 'scout_taunt_the_trackmans_touchdown_boxing_gloves_swing1', 'soldier_tauntcan_it_boxing_gloves_swing1', 'weapon_boxinggloves.miss', 'weapon_metalgloves.miss']"
-Full Path:,sound/weapons/boxing_gloves_swing1.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick01.vcd', 'scenes/workshop/player/scout/low/taunt_the_homerunners_hobby.vcd', 'scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd', 'scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/soldier/low/tauntcan_it.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd', 'scenes/workshop/player/spy/low/taunt_the_crypt_creeper_intro.vcd']"
-Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', ""Taunt: Buffoon's Bivouac"", 'Taunt: Can It!', 'Taunt: Flying Colors', 'Taunt: Fore-Head Slice', 'Taunt: Mannrobics', 'Taunt: The Boston Boarder', 'Taunt: The Crypt Creeper', ""Taunt: The Homerunner's Hobby"", ""Taunt: The Trackman's Touchdown""]"
+Full Path:,sound/weapons/boxing_gloves_swing1.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick01.vcd', 'scenes/workshop/player/scout/low/taunt_the_homerunners_hobby.vcd', 'scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd', 'scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/soldier/low/tauntcan_it.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd', 'scenes/workshop/player/spy/low/taunt_the_crypt_creeper_intro.vcd']"
+Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', ""Taunt: Buffoon's Bivouac"", 'Taunt: Can It!', 'Taunt: Flying Colors', 'Taunt: Fore-Head Slice', 'Taunt: Mannrobics', 'Taunt: Tex Support', 'Taunt: The Boston Boarder', 'Taunt: The Crypt Creeper', ""Taunt: The Homerunner's Hobby"", ""Taunt: The Trackman's Touchdown""]"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,boxing_gloves_swing2,,Events:,"['bostonbasher.swing', 'evictionnotice.swing', 'scout_taunt_the_homerunners_hobby_boxing_gloves_swing2', 'scout_taunt_the_trackmans_touchdown_boxing_gloves_swing2', 'weapon_boxinggloves.miss', 'weapon_metalgloves.miss']"
-Full Path:,sound/weapons/boxing_gloves_swing2.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/engineer/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/heavy/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/medic/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/pyro/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick02.vcd', 'scenes/workshop/player/scout/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/scout/low/taunt_the_homerunners_hobby_outro.vcd', 'scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd', 'scenes/workshop/player/sniper/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd', 'scenes/workshop/player/spy/low/taunt_the_fist_bump_action.vcd']"
-Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', 'Taunt: Flying Colors', 'Taunt: Mannrobics', 'Taunt: The Boston Boarder', 'Taunt: The Fist Bump', ""Taunt: The Homerunner's Hobby"", ""Taunt: The Trackman's Touchdown""]"
+Full Path:,sound/weapons/boxing_gloves_swing2.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/heavy/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/medic/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/pyro/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick02.vcd', 'scenes/workshop/player/scout/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/scout/low/taunt_the_homerunners_hobby_outro.vcd', 'scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd', 'scenes/workshop/player/sniper/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_the_fist_bump_action.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd', 'scenes/workshop/player/spy/low/taunt_the_fist_bump_action.vcd']"
+Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', 'Taunt: Flying Colors', 'Taunt: Mannrobics', 'Taunt: Tex Support', 'Taunt: The Boston Boarder', 'Taunt: The Fist Bump', ""Taunt: The Homerunner's Hobby"", ""Taunt: The Trackman's Touchdown""]"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,boxing_gloves_swing4,,Events:,"['bostonbasher.swing', 'demo_taunt_forehead_slice_boxing_gloves_swing4', 'engineer_taunt_texan_trickshot_boxing_gloves_swing4', 'evictionnotice.swing', 'weapon_boxinggloves.miss', 'weapon_metalgloves.miss']"
-Full Path:,sound/weapons/boxing_gloves_swing4.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd']"
-Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', 'Taunt: Flying Colors', 'Taunt: Fore-Head Slice', 'Taunt: Mannrobics', 'Taunt: Texan Trickshot']"
+Full Path:,sound/weapons/boxing_gloves_swing4.wav,,Scenes:,"['scenes/player/soldier/low/taunt_aerobic_b.vcd', 'scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd', 'scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd', 'scenes/workshop/player/spy/low/taunt_flying_colors.vcd']"
+Transcription:,,,Responses:,"['Taunt: Bare Knuckle Beatdown', 'Taunt: Flying Colors', 'Taunt: Fore-Head Slice', 'Taunt: Mannrobics', 'Taunt: Tex Support', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2135,8 +2135,8 @@ Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,draw_melee,,Events:,"['soldier_tauntcan_it_draw_melee', 'weapon_boxinggloves.draw', 'weapon_brandingiron.draw', 'weapon_fireaxe.draw', 'weapon_fist.draw', 'weapon_knife.draw', 'weapon_metalgloves.draw']"
-Full Path:,sound/weapons/draw_melee.wav,,Scenes:,"['scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd', 'scenes/workshop/player/soldier/low/tauntcan_it.vcd']"
-Transcription:,,,Responses:,"['Taunt: Can It!', 'Taunt: One-Eyed Punt!', 'Taunt: The Boston Boarder']"
+Full Path:,sound/weapons/draw_melee.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd', 'scenes/workshop/player/scout/low/taunt_the_boston_boarder_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd', 'scenes/workshop/player/soldier/low/tauntcan_it.vcd']"
+Transcription:,,,Responses:,"['Taunt: Can It!', 'Taunt: One-Eyed Punt!', 'Taunt: Tex Support', 'Taunt: The Boston Boarder']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2183,8 +2183,8 @@ Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,draw_secondary,,Events:,"['weapon_bottle.draw', 'weapon_flaregun.draw', 'weapon_grenadelauncher.draw', 'weapon_medigun.draw', 'weapon_pistol.draw', 'weapon_reserve_shooter.draw', 'weapon_revolver.draw', 'weapon_scatter_gun.draw', 'weapon_shotgun.draw', 'weapon_smg.draw', 'weapon_toolbox.draw']"
-Full Path:,sound/weapons/draw_secondary.wav,,Scenes:,['scenes/workshop/player/scout/low/taunt_healthcarehog.vcd']
-Transcription:,,,Responses:,['Taunt: Healthcare Hog']
+Full Path:,sound/weapons/draw_secondary.wav,,Scenes:,"['scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/scout/low/taunt_healthcarehog.vcd']"
+Transcription:,,,Responses:,"['Taunt: Get Well Soon', 'Taunt: Healthcare Hog']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -3047,8 +3047,8 @@ Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,gunslinger_three_hit,,Events:,['weapon_gunslinger.threehit']
-Full Path:,sound/weapons/gunslinger_three_hit.wav,,Scenes:,[]
-Transcription:,,,Responses:,[]
+Full Path:,sound/weapons/gunslinger_three_hit.wav,,Scenes:,['scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']
+Transcription:,,,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

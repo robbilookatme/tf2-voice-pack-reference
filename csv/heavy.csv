@@ -70,9 +70,9 @@ Transcription:,"""Everyone loses!"" (laughs sarcastically)",,Responses:,['Player
 Your Line:,,,Rules:,['PlayerStalemateHeavy']
 ,,,Criteria:,"[['ConceptPlayerStalemate', 'IsHeavy']]"
 
-Filename:,heavy_autodejectedtie03,,Events:,['heavy.autodejectedtie03']
-Full Path:,sound/vo/heavy_autodejectedtie03.mp3,,Scenes:,['scenes/player/heavy/low/201.vcd']
-Transcription:,Aauugh!,,Responses:,"['HeavyJarateHit', 'PlayerStalemateHeavy', 'RejectedDuelHeavy']"
+Filename:,heavy_autodejectedtie03,,Events:,"['heavy.autodejectedtie03', 'heavy_taunt_the_easy_breeze_yawn']"
+Full Path:,sound/vo/heavy_autodejectedtie03.mp3,,Scenes:,"['scenes/player/heavy/low/201.vcd', 'scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Aauugh!,,Responses:,"['HeavyJarateHit', 'PlayerStalemateHeavy', 'RejectedDuelHeavy', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['HeavyJarateHit', 'PlayerStalemateHeavy', 'RejectedDuelHeavy']"
 ,,,Criteria:,"[['ConceptDuelRejected', 'IsHeavy'], ['ConceptJarateHit', 'IsHeavy', '50PercentChance'], ['ConceptPlayerStalemate', 'IsHeavy']]"
 
@@ -712,9 +712,9 @@ Transcription:,Hide coward! I will find you.,,Responses:,"['PlayerKilledDominati
 Your Line:,,,Rules:,"['PlayerKilledDominatingHeavy', 'RejectedDuelHeavy']"
 ,,,Criteria:,"[['ConceptDuelRejected', 'IsHeavy'], ['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,heavy_domination07,,Events:,"['heavy.bare_knuckle_beatdown_outro', 'heavy.domination07', 'heavy_taunt_crushing_headache_1']"
-Full Path:,sound/vo/heavy_domination07.mp3,,Scenes:,"['scenes/player/heavy/low/2078.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown_outro.vcd', 'scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd']"
-Transcription:,I have squashed you like bug!,,Responses:,"['PlayerKilledDominatingHeavy', 'Taunt: Bare Knuckle Beatdown', 'Taunt: Crushing Defeat']"
+Filename:,heavy_domination07,,Events:,"['heavy.bare_knuckle_beatdown_outro', 'heavy.domination07', 'heavy_taunt_crushing_headache_1', 'heavy_taunt_the_easy_breeze']"
+Full Path:,sound/vo/heavy_domination07.mp3,,Scenes:,"['scenes/player/heavy/low/2078.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown_outro.vcd', 'scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd', 'scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd']"
+Transcription:,I have squashed you like bug!,,Responses:,"['PlayerKilledDominatingHeavy', 'Taunt: Bare Knuckle Beatdown', 'Taunt: Crushing Defeat', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['PlayerKilledDominatingHeavy']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -754,9 +754,9 @@ Transcription:,I promise you pain without end.,,Responses:,"['AcceptedDuelHeavy'
 Your Line:,,,Rules:,"['AcceptedDuelHeavy', 'PlayerKilledDominatingHeavy']"
 ,,,Criteria:,"[['ConceptIAcceptDuel', 'IsHeavy'], ['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,heavy_domination14,,Events:,['heavy.domination14']
-Full Path:,sound/vo/heavy_domination14.mp3,,Scenes:,['scenes/player/heavy/low/2085.vcd']
-Transcription:,You cannot beat me!,,Responses:,['PlayerKilledDominatingHeavy']
+Filename:,heavy_domination14,,Events:,"['heavy.domination14', 'heavy_taunt_the_easy_breeze']"
+Full Path:,sound/vo/heavy_domination14.mp3,,Scenes:,"['scenes/player/heavy/low/2085.vcd', 'scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd']"
+Transcription:,You cannot beat me!,,Responses:,"['PlayerKilledDominatingHeavy', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['PlayerKilledDominatingHeavy']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -778,9 +778,9 @@ Transcription:,You are dead. Not big surprise.,,Responses:,"['PlayerKilledDomina
 Your Line:,,,Rules:,['PlayerKilledDominatingHeavy']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,heavy_domination18,,Events:,"['heavy.bare_knuckle_beatdown_outro', 'heavy.domination18', 'taunt_burstchester_heavy_01']"
-Full Path:,sound/vo/heavy_domination18.mp3,,Scenes:,"['scenes/player/heavy/low/2256.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown_outro.vcd', 'scenes/workshop/player/heavy/low/taunt_burstchester.vcd']"
-Transcription:,Killing you is full time job now.,,Responses:,"['PlayerKilledDominatingHeavy', 'Taunt: Bare Knuckle Beatdown', 'Taunt: Burstchester']"
+Filename:,heavy_domination18,,Events:,"['heavy.bare_knuckle_beatdown_outro', 'heavy.domination18', 'heavy_taunt_the_easy_breeze', 'taunt_burstchester_heavy_01']"
+Full Path:,sound/vo/heavy_domination18.mp3,,Scenes:,"['scenes/player/heavy/low/2256.vcd', 'scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown_outro.vcd', 'scenes/workshop/player/heavy/low/taunt_burstchester.vcd', 'scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Killing you is full time job now.,,Responses:,"['PlayerKilledDominatingHeavy', 'Taunt: Bare Knuckle Beatdown', 'Taunt: Burstchester', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['PlayerKilledDominatingHeavy']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsHeavy', 'IsDominated', 'AppliesContext:HeavyKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 

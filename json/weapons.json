@@ -1983,6 +1983,7 @@
             "Taunt: Flying Colors",
             "Taunt: Fore-Head Slice",
             "Taunt: Mannrobics",
+            "Taunt: Tex Support",
             "Taunt: The Boston Boarder",
             "Taunt: The Crypt Creeper",
             "Taunt: The Homerunner's Hobby",
@@ -1992,6 +1993,7 @@
         "scenes": [
             "scenes/player/soldier/low/taunt_aerobic_b.vcd",
             "scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick01.vcd",
             "scenes/workshop/player/scout/low/taunt_the_homerunners_hobby.vcd",
@@ -2020,6 +2022,7 @@
             "Taunt: Bare Knuckle Beatdown",
             "Taunt: Flying Colors",
             "Taunt: Mannrobics",
+            "Taunt: Tex Support",
             "Taunt: The Boston Boarder",
             "Taunt: The Fist Bump",
             "Taunt: The Homerunner's Hobby",
@@ -2029,6 +2032,7 @@
         "scenes": [
             "scenes/player/soldier/low/taunt_aerobic_b.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_fist_bump_action.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_fist_bump_action.vcd",
@@ -2064,12 +2068,14 @@
             "Taunt: Flying Colors",
             "Taunt: Fore-Head Slice",
             "Taunt: Mannrobics",
+            "Taunt: Tex Support",
             "Taunt: Texan Trickshot"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/soldier/low/taunt_aerobic_b.vcd",
             "scenes/workshop/player/demoman/low/taunt_forehead_slice.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd",
             "scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd",
             "scenes/workshop/player/soldier/low/taunt_flying_colors_outro.vcd",
@@ -5017,10 +5023,12 @@
         "responses": [
             "Taunt: Can It!",
             "Taunt: One-Eyed Punt!",
+            "Taunt: Tex Support",
             "Taunt: The Boston Boarder"
         ],
         "rules": [],
         "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder_outro.vcd",
             "scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd",
@@ -5170,10 +5178,12 @@
             "weapon_toolbox.draw"
         ],
         "responses": [
+            "Taunt: Get Well Soon",
             "Taunt: Healthcare Hog"
         ],
         "rules": [],
         "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/scout/low/taunt_healthcarehog.vcd"
         ],
         "state": "used",
@@ -7019,9 +7029,13 @@
         "events": [
             "weapon_gunslinger.threehit"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: No Sweat!"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
+        ],
         "state": "used",
         "transcript": ""
     },

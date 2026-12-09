@@ -316,9 +316,9 @@ Transcription:,"We did it, hehah!",,Responses:,['PlayerCheersDemoman']
 Your Line:,,,Rules:,['PlayerCheersDemoman']
 ,,,Criteria:,"[['ConceptPlayerCheers', 'IsDemoman']]"
 
-Filename:,demoman_cheers05,,Events:,['demoman.cheers05']
-Full Path:,sound/vo/demoman_cheers05.mp3,,Scenes:,['scenes/player/demoman/low/886.vcd']
-Transcription:,See? I told ye they were a buncha' wee lasses!,,Responses:,"['PlayerCheersDemoman', 'PlayerKilledDominatingDemoman']"
+Filename:,demoman_cheers05,,Events:,"['demo_taunt_the_easy_breeze', 'demoman.cheers05']"
+Full Path:,sound/vo/demoman_cheers05.mp3,,Scenes:,"['scenes/player/demoman/low/886.vcd', 'scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd']"
+Transcription:,See? I told ye they were a buncha' wee lasses!,,Responses:,"['PlayerCheersDemoman', 'PlayerKilledDominatingDemoman', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['PlayerCheersDemoman', 'PlayerKilledDominatingDemoman']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsDemoman', 'IsDominated', 'AppliesContext:DemomanKillSpeech:1:10', 'AppliesContext:IsDominating:1:10'], ['ConceptPlayerCheers', 'IsDemoman']]"
 
@@ -1810,9 +1810,9 @@ Transcription:,"Ach, well done, lad!",,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,demo_quest_complete_easy_02,,Events:,['toughbreak_win_contract_demo']
-Full Path:,sound/vo/toughbreak/demo_quest_complete_easy_02.mp3,,Scenes:,[]
-Transcription:,"Ho, hoh! Was that it, then?",,Responses:,[]
+Filename:,demo_quest_complete_easy_02,,Events:,"['demo_taunt_the_easy_breeze', 'toughbreak_win_contract_demo']"
+Full Path:,sound/vo/toughbreak/demo_quest_complete_easy_02.mp3,,Scenes:,['scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd']
+Transcription:,"Ho, hoh! Was that it, then?",,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -1822,9 +1822,9 @@ Transcription:,Are we done? I was just getting warmed up!,,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,demo_quest_complete_easy_04,,Events:,['toughbreak_win_contract_demo']
-Full Path:,sound/vo/toughbreak/demo_quest_complete_easy_04.mp3,,Scenes:,[]
-Transcription:,"Oh, too bloody easy!",,Responses:,[]
+Filename:,demo_quest_complete_easy_04,,Events:,"['demo_taunt_the_easy_breeze', 'toughbreak_win_contract_demo']"
+Full Path:,sound/vo/toughbreak/demo_quest_complete_easy_04.mp3,,Scenes:,['scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd']
+Transcription:,"Oh, too bloody easy!",,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2386,9 +2386,9 @@ Transcription:,,,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,taunt_demo_flip_neg_02,,Events:,"['demo_taunt_flip_random_flipflipfinish', 'demo_taunt_scotsmans_stagger_taunt_hop']"
-Full Path:,sound/vo/taunts/demo/taunt_demo_flip_neg_02.mp3,,Scenes:,"['scenes/workshop/player/demoman/low/taunt_scotsmans_stagger.vcd', 'scenes/workshop/player/demoman/low/taunt_the_fist_bump.vcd']"
-Transcription:,Uhhh!,,Responses:,"[""Taunt: Scotsmann's Stagger"", 'Taunt: The Fist Bump']"
+Filename:,taunt_demo_flip_neg_02,,Events:,"['demo_taunt_flip_random_flipflipfinish', 'demo_taunt_scotsmans_stagger_taunt_hop', 'demo_taunt_the_easy_breeze_yawn']"
+Full Path:,sound/vo/taunts/demo/taunt_demo_flip_neg_02.mp3,,Scenes:,"['scenes/workshop/player/demoman/low/taunt_scotsmans_stagger.vcd', 'scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/demoman/low/taunt_the_fist_bump.vcd']"
+Transcription:,Uhhh!,,Responses:,"['Taunt: No Sweat!', ""Taunt: Scotsmann's Stagger"", 'Taunt: The Fist Bump']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -3220,9 +3220,9 @@ Transcription:,"Hoh hor! Was that it, then?",,Responses:,['PlayerMatchWinCompDem
 Your Line:,,,Rules:,['PlayerMatchWinCompDemoman']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsDemoman', '40PercentChance']]"
 
-Filename:,cm_demo_matchwon_04,,Events:,['cm_demo_matchwon_04']
-Full Path:,sound/vo/compmode/cm_demo_matchwon_04.mp3,,Scenes:,['scenes/player/demoman/low/cm_demo_matchwon_04.vcd']
-Transcription:,Are we done? I was just gettin' warmed up!,,Responses:,['PlayerMatchWinCompDemoman']
+Filename:,cm_demo_matchwon_04,,Events:,"['cm_demo_matchwon_04', 'demo_taunt_the_easy_breeze']"
+Full Path:,sound/vo/compmode/cm_demo_matchwon_04.mp3,,Scenes:,"['scenes/player/demoman/low/cm_demo_matchwon_04.vcd', 'scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Are we done? I was just gettin' warmed up!,,Responses:,"['PlayerMatchWinCompDemoman', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['PlayerMatchWinCompDemoman']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsDemoman', '40PercentChance']]"
 

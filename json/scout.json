@@ -12857,15 +12857,18 @@
         "criteria": [],
         "events": [
             "scout.laughevil01",
+            "scout_taunt_the_easy_breeze_laugh",
             "scout_taunt_the_final_score_scout_scout_laughevil01",
             "taunt_killer_signature_scout_intro"
         ],
         "responses": [
+            "Taunt: No Sweat!",
             "Taunt: The Final Score",
             "Taunt: The Killer Signature"
         ],
         "rules": [],
         "scenes": [
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd"
         ],
@@ -12911,10 +12914,12 @@
         ],
         "events": [
             "scout.laughevil03",
+            "scout_taunt_the_easy_breeze_laugh",
             "taunt_killer_signature_scout_intro"
         ],
         "responses": [
             "PlayerTauntsScout",
+            "Taunt: No Sweat!",
             "Taunt: The Killer Signature"
         ],
         "rules": [
@@ -12922,6 +12927,7 @@
         ],
         "scenes": [
             "scenes/player/scout/low/1298.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd"
         ],
         "state": "used",
@@ -23917,15 +23923,18 @@
         "criteria": [],
         "events": [
             "scout_taunt_batman_2_yawn",
+            "scout_taunt_the_easy_breeze_yawn",
             "taunt_killer_signature_scout_intro"
         ],
         "responses": [
             "Taunt: Battin' a Thousand",
+            "Taunt: No Sweat!",
             "Taunt: The Killer Signature"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/scout/low/taunt_bat_man.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd"
         ],
         "state": "used",
@@ -23936,6 +23945,7 @@
         "criteria": [],
         "events": [
             "scout_taunt_batman_2_yawn",
+            "scout_taunt_the_easy_breeze_yawn",
             "taunt_killer_signature_scout_intro",
             "taunt_scout_chairholder_loop_c",
             "taunt_scout_showrunners_spirit_voice_b"
@@ -23943,6 +23953,7 @@
         "responses": [
             "Taunt: Battin' a Thousand",
             "Taunt: Chairholder",
+            "Taunt: No Sweat!",
             "Taunt: Showrunner's Spirit",
             "Taunt: The Killer Signature"
         ],
@@ -23951,6 +23962,7 @@
             "scenes/player/scout/low/taunt_bat_man.vcd",
             "scenes/workshop/player/scout/low/taunt_chairholder.vcd",
             "scenes/workshop/player/scout/low/taunt_showrunners_spirit.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd"
         ],
         "state": "used",
@@ -23961,16 +23973,19 @@
         "criteria": [],
         "events": [
             "scout_taunt_batman_2_yawn",
+            "scout_taunt_the_easy_breeze_yawn",
             "taunt_scout_chairholder_loop_c"
         ],
         "responses": [
             "Taunt: Battin' a Thousand",
-            "Taunt: Chairholder"
+            "Taunt: Chairholder",
+            "Taunt: No Sweat!"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/scout/low/taunt_bat_man.vcd",
-            "scenes/workshop/player/scout/low/taunt_chairholder.vcd"
+            "scenes/workshop/player/scout/low/taunt_chairholder.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "[yawns] \"Makin' it look easy here!\""

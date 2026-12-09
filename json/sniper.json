@@ -7373,16 +7373,19 @@
             ]
         ],
         "events": [
-            "sniper.domination03"
+            "sniper.domination03",
+            "sniper_taunt_the_easy_breeze"
         ],
         "responses": [
-            "KilledPlayerDominatingSniper"
+            "KilledPlayerDominatingSniper",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerDominatingSniper"
         ],
         "scenes": [
-            "scenes/player/sniper/low/2294.vcd"
+            "scenes/player/sniper/low/2294.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "This is getting too easy, mate."
@@ -7401,16 +7404,19 @@
             ]
         ],
         "events": [
-            "sniper.domination04"
+            "sniper.domination04",
+            "sniper_taunt_the_easy_breeze"
         ],
         "responses": [
-            "KilledPlayerDominatingSniper"
+            "KilledPlayerDominatingSniper",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerDominatingSniper"
         ],
         "scenes": [
-            "scenes/player/sniper/low/2356.vcd"
+            "scenes/player/sniper/low/2356.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "I'm running outta places to put holes in ya."
@@ -7513,16 +7519,19 @@
             ]
         ],
         "events": [
-            "sniper.domination08"
+            "sniper.domination08",
+            "sniper_taunt_the_easy_breeze"
         ],
         "responses": [
-            "KilledPlayerDominatingSniper"
+            "KilledPlayerDominatingSniper",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerDominatingSniper"
         ],
         "scenes": [
-            "scenes/player/sniper/low/2362.vcd"
+            "scenes/player/sniper/low/2362.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "This is getting embarrassing."
@@ -7889,16 +7898,19 @@
             ]
         ],
         "events": [
-            "sniper.domination20"
+            "sniper.domination20",
+            "sniper_taunt_the_easy_breeze"
         ],
         "responses": [
-            "KilledPlayerDominatingSniper"
+            "KilledPlayerDominatingSniper",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerDominatingSniper"
         ],
         "scenes": [
-            "scenes/player/sniper/low/2460.vcd"
+            "scenes/player/sniper/low/2460.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "I'm just getting warmed up."
@@ -12931,13 +12943,15 @@
             ]
         ],
         "events": [
-            "sniper.negativevocalization04"
+            "sniper.negativevocalization04",
+            "sniper_taunt_the_easy_breeze_yawn"
         ],
         "responses": [
             "PlayerLostPointSniper",
             "PlayerNegativeSniper",
             "SniperJarateHit",
             "Taunt: Mourning Mercs",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail"
         ],
         "rules": [
@@ -12948,7 +12962,8 @@
         "scenes": [
             "scenes/player/sniper/low/1689.vcd",
             "scenes/workshop/player/sniper/low/taunt_mourning_mercs.vcd",
-            "scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd"
+            "scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Argh..."

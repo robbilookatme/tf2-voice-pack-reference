@@ -2014,9 +2014,9 @@ Transcription:,Maggots!,,Responses:,"['KilledPlayerManySoldier', 'SoldierTauntPr
 Your Line:,,,Rules:,"['KilledPlayerManySoldier', 'SoldierTauntPlayerAirStrike', 'SoldierTauntPlayerPrimary']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsManyRecentKills', '30PercentChance', 'IsWeaponPrimary', 'KilledPlayerDelay', 'SoldierNotKillSpeech', 'IsSoldier', 'AppliesContext:SoldierKillSpeech:1:10'], ['ConceptPlayerTaunt', 'IsSoldier', 'WeaponIsRocket'], ['ConceptPlayerTaunt', 'IsSoldier', 'WeaponIsRocketLauncherAirStrike']]"
 
-Filename:,soldier_taunts02,,Events:,"['soldier.statue', 'soldier.taunts02', 'taunt_soldier_buffoons_bivouac_end_a', 'taunt_soldier_oneeyedpunt_start']"
-Full Path:,sound/vo/taunts/soldier_taunts02.mp3,,Scenes:,"['scenes/player/soldier/low/1188.vcd', 'scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd']"
-Transcription:,Time to inform your next of kin!,,Responses:,"['KilledPlayerVeryManySoldier', 'MeleeDareSoldier', ""Taunt: Buffoon's Bivouac"", 'Taunt: One-Eyed Punt!']"
+Filename:,soldier_taunts02,,Events:,"['soldier.statue', 'soldier.taunts02', 'soldier_taunt_the_easy_breeze', 'taunt_soldier_buffoons_bivouac_end_a', 'taunt_soldier_oneeyedpunt_start']"
+Full Path:,sound/vo/taunts/soldier_taunts02.mp3,,Scenes:,"['scenes/player/soldier/low/1188.vcd', 'scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd', 'scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Time to inform your next of kin!,,Responses:,"['KilledPlayerVeryManySoldier', 'MeleeDareSoldier', ""Taunt: Buffoon's Bivouac"", 'Taunt: No Sweat!', 'Taunt: One-Eyed Punt!']"
 Your Line:,,,Rules:,"['KilledPlayerVeryManySoldier', 'MeleeDareSoldier']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsVeryManyRecentKills', '50PercentChance', 'IsWeaponPrimary', 'KilledPlayerDelay', 'SoldierNotKillSpeech', 'IsSoldier', 'AppliesContext:SoldierKillSpeech:1:10'], ['ConceptRequestDuel', 'IsSoldier']]"
 
@@ -2032,15 +2032,15 @@ Transcription:,You are scum! You are nothin' but a buncha' cowards!,,Responses:,
 Your Line:,,,Rules:,['InvulnerableSpeechSoldier']
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsSoldier', 'IsInvulnerable', 'SoldierNotInvulnerableSpeech', 'AppliesContext:SoldierInvulnerableSpeech:1:30']]"
 
-Filename:,soldier_taunts05,,Events:,"['soldier.statue', 'soldier.taunts05']"
-Full Path:,sound/vo/taunts/soldier_taunts05.mp3,,Scenes:,['scenes/player/soldier/low/1191.vcd']
-Transcription:,I am going to enjoy killing each and every one of you sorry sacks of scum!,,Responses:,['InvulnerableSpeechSoldier']
+Filename:,soldier_taunts05,,Events:,"['soldier.statue', 'soldier.taunts05', 'soldier_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/soldier_taunts05.mp3,,Scenes:,"['scenes/player/soldier/low/1191.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd']"
+Transcription:,I am going to enjoy killing each and every one of you sorry sacks of scum!,,Responses:,"['InvulnerableSpeechSoldier', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['InvulnerableSpeechSoldier']
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsSoldier', 'IsInvulnerable', 'SoldierNotInvulnerableSpeech', 'AppliesContext:SoldierInvulnerableSpeech:1:30']]"
 
-Filename:,soldier_taunts06,,Events:,"['soldier.statue', 'soldier.taunts06']"
-Full Path:,sound/vo/taunts/soldier_taunts06.mp3,,Scenes:,['scenes/player/soldier/low/1194.vcd']
-Transcription:,You sissified maggot scum have just signed your death warrants!,,Responses:,['InvulnerableSpeechSoldier']
+Filename:,soldier_taunts06,,Events:,"['soldier.statue', 'soldier.taunts06', 'soldier_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/soldier_taunts06.mp3,,Scenes:,"['scenes/player/soldier/low/1194.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd']"
+Transcription:,You sissified maggot scum have just signed your death warrants!,,Responses:,"['InvulnerableSpeechSoldier', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['InvulnerableSpeechSoldier']
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsSoldier', 'IsInvulnerable', 'SoldierNotInvulnerableSpeech', 'AppliesContext:SoldierInvulnerableSpeech:1:30']]"
 
@@ -2086,15 +2086,15 @@ Transcription:,I joined this team just to kill maggots like you.,,Responses:,"['
 Your Line:,,,Rules:,"['MeleeDareSoldier', 'PlayerKilledDominatingSoldier']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSoldier', 'IsDominated', 'AppliesContext:SoldierKillSpeech:1:10', 'AppliesContext:IsDominating:1:10'], ['ConceptRequestDuel', 'IsSoldier']]"
 
-Filename:,soldier_taunts14,,Events:,"['soldier.profane_puppeteer', 'soldier.statue', 'soldier.taunts14']"
-Full Path:,sound/vo/taunts/soldier_taunts14.mp3,,Scenes:,"['scenes/player/soldier/low/1203.vcd', 'scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd']"
-Transcription:,"Do not look at me, I did not ask you a question!",,Responses:,"['MeleeDareCombatSoldier', 'Taunt: The Profane Puppeteer']"
+Filename:,soldier_taunts14,,Events:,"['soldier.profane_puppeteer', 'soldier.statue', 'soldier.taunts14', 'soldier_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/soldier_taunts14.mp3,,Scenes:,"['scenes/player/soldier/low/1203.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd']"
+Transcription:,"Do not look at me, I did not ask you a question!",,Responses:,"['MeleeDareCombatSoldier', 'Taunt: No Sweat!', 'Taunt: The Profane Puppeteer']"
 Your Line:,,,Rules:,['MeleeDareCombatSoldier']
 ,,,Criteria:,"[['ConceptPlayerBattleCry', 'IsWeaponMelee', 'IsSoldier', 'IsCrosshairEnemy']]"
 
-Filename:,soldier_taunts15,,Events:,"['soldier.profane_puppeteer', 'soldier.statue', 'soldier.taunts15']"
-Full Path:,sound/vo/taunts/soldier_taunts15.mp3,,Scenes:,"['scenes/player/soldier/low/1204.vcd', 'scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd']"
-Transcription:,"Surrender now, maggots, and you will not be harmed!",,Responses:,"['InvulnerableSpeechSoldier', 'Taunt: The Profane Puppeteer']"
+Filename:,soldier_taunts15,,Events:,"['soldier.profane_puppeteer', 'soldier.statue', 'soldier.taunts15', 'soldier_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/soldier_taunts15.mp3,,Scenes:,"['scenes/player/soldier/low/1204.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd']"
+Transcription:,"Surrender now, maggots, and you will not be harmed!",,Responses:,"['InvulnerableSpeechSoldier', 'Taunt: No Sweat!', 'Taunt: The Profane Puppeteer']"
 Your Line:,,,Rules:,['InvulnerableSpeechSoldier']
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsSoldier', 'IsInvulnerable', 'SoldierNotInvulnerableSpeech', 'AppliesContext:SoldierInvulnerableSpeech:1:30']]"
 
@@ -3592,9 +3592,9 @@ Transcription:,[sip],,Responses:,"['Taunt: Fresh Brewed Victory', ""Taunt: Shoot
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,taunt_soldier_coffee_5_coffee_ahh,,Events:,['soldier_taunt_coffee_3_ahhhh']
-Full Path:,sound/vo/taunts/soldier/taunt_soldier_coffee_5_coffee_ahh.mp3,,Scenes:,['scenes/player/soldier/low/taunt_coffee.vcd']
-Transcription:,[sigh of contentment],,Responses:,['Taunt: Fresh Brewed Victory']
+Filename:,taunt_soldier_coffee_5_coffee_ahh,,Events:,"['soldier_taunt_coffee_3_ahhhh', 'soldier_taunt_the_easy_breeze_yawn']"
+Full Path:,sound/vo/taunts/soldier/taunt_soldier_coffee_5_coffee_ahh.mp3,,Scenes:,"['scenes/player/soldier/low/taunt_coffee.vcd', 'scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd']"
+Transcription:,[sigh of contentment],,Responses:,"['Taunt: Fresh Brewed Victory', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

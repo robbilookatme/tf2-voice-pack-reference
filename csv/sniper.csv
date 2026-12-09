@@ -940,15 +940,15 @@ Transcription:,You're gonna keep finding yourself belly up.,,Responses:,['Killed
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,sniper_domination03,,Events:,['sniper.domination03']
-Full Path:,sound/vo/sniper_domination03.mp3,,Scenes:,['scenes/player/sniper/low/2294.vcd']
-Transcription:,"This is getting too easy, mate.",,Responses:,['KilledPlayerDominatingSniper']
+Filename:,sniper_domination03,,Events:,"['sniper.domination03', 'sniper_taunt_the_easy_breeze']"
+Full Path:,sound/vo/sniper_domination03.mp3,,Scenes:,"['scenes/player/sniper/low/2294.vcd', 'scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd']"
+Transcription:,"This is getting too easy, mate.",,Responses:,"['KilledPlayerDominatingSniper', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,sniper_domination04,,Events:,['sniper.domination04']
-Full Path:,sound/vo/sniper_domination04.mp3,,Scenes:,['scenes/player/sniper/low/2356.vcd']
-Transcription:,I'm running outta places to put holes in ya.,,Responses:,['KilledPlayerDominatingSniper']
+Filename:,sniper_domination04,,Events:,"['sniper.domination04', 'sniper_taunt_the_easy_breeze']"
+Full Path:,sound/vo/sniper_domination04.mp3,,Scenes:,"['scenes/player/sniper/low/2356.vcd', 'scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd']"
+Transcription:,I'm running outta places to put holes in ya.,,Responses:,"['KilledPlayerDominatingSniper', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -970,9 +970,9 @@ Transcription:,"If your strategy is to build me confidence, it's working.",,Resp
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,sniper_domination08,,Events:,['sniper.domination08']
-Full Path:,sound/vo/sniper_domination08.mp3,,Scenes:,['scenes/player/sniper/low/2362.vcd']
-Transcription:,This is getting embarrassing.,,Responses:,['KilledPlayerDominatingSniper']
+Filename:,sniper_domination08,,Events:,"['sniper.domination08', 'sniper_taunt_the_easy_breeze']"
+Full Path:,sound/vo/sniper_domination08.mp3,,Scenes:,"['scenes/player/sniper/low/2362.vcd', 'scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd']"
+Transcription:,This is getting embarrassing.,,Responses:,"['KilledPlayerDominatingSniper', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -1042,9 +1042,9 @@ Transcription:,This is just getting started.,,Responses:,['KilledPlayerDominatin
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,sniper_domination20,,Events:,['sniper.domination20']
-Full Path:,sound/vo/sniper_domination20.mp3,,Scenes:,['scenes/player/sniper/low/2460.vcd']
-Transcription:,I'm just getting warmed up.,,Responses:,['KilledPlayerDominatingSniper']
+Filename:,sniper_domination20,,Events:,"['sniper.domination20', 'sniper_taunt_the_easy_breeze']"
+Full Path:,sound/vo/sniper_domination20.mp3,,Scenes:,"['scenes/player/sniper/low/2460.vcd', 'scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd']"
+Transcription:,I'm just getting warmed up.,,Responses:,"['KilledPlayerDominatingSniper', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['KilledPlayerDominatingSniper']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsSniper', 'DeployedContext', '50PercentChance', 'IsDominated', 'AppliesContext:SniperKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -1852,9 +1852,9 @@ Transcription:,Ah... piss!,,Responses:,"['PlayerLostPointSniper', 'PlayerNegativ
 Your Line:,,,Rules:,"['PlayerLostPointSniper', 'PlayerNegativeSniper', 'SniperJarateHit']"
 ,,,Criteria:,"[['ConceptJarateHit', 'IsSniper', '50PercentChance'], ['ConceptPlayerLostPoint', 'IsSniper'], ['ConceptPlayerNegative', 'IsSniper']]"
 
-Filename:,sniper_negativevocalization04,,Events:,['sniper.negativevocalization04']
-Full Path:,sound/vo/sniper_negativevocalization04.mp3,,Scenes:,"['scenes/player/sniper/low/1689.vcd', 'scenes/workshop/player/sniper/low/taunt_mourning_mercs.vcd', 'scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd']"
-Transcription:,Argh...,,Responses:,"['PlayerLostPointSniper', 'PlayerNegativeSniper', 'SniperJarateHit', 'Taunt: Mourning Mercs', 'Taunt: The Critical Fail']"
+Filename:,sniper_negativevocalization04,,Events:,"['sniper.negativevocalization04', 'sniper_taunt_the_easy_breeze_yawn']"
+Full Path:,sound/vo/sniper_negativevocalization04.mp3,,Scenes:,"['scenes/player/sniper/low/1689.vcd', 'scenes/workshop/player/sniper/low/taunt_mourning_mercs.vcd', 'scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd', 'scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Argh...,,Responses:,"['PlayerLostPointSniper', 'PlayerNegativeSniper', 'SniperJarateHit', 'Taunt: Mourning Mercs', 'Taunt: No Sweat!', 'Taunt: The Critical Fail']"
 Your Line:,,,Rules:,"['PlayerLostPointSniper', 'PlayerNegativeSniper', 'SniperJarateHit']"
 ,,,Criteria:,"[['ConceptJarateHit', 'IsSniper', '50PercentChance'], ['ConceptPlayerLostPoint', 'IsSniper'], ['ConceptPlayerNegative', 'IsSniper']]"
 

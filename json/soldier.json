@@ -20086,14 +20086,17 @@
         "base_name": "taunt_soldier_coffee_5_coffee_ahh",
         "criteria": [],
         "events": [
-            "soldier_taunt_coffee_3_ahhhh"
+            "soldier_taunt_coffee_3_ahhhh",
+            "soldier_taunt_the_easy_breeze_yawn"
         ],
         "responses": [
-            "Taunt: Fresh Brewed Victory"
+            "Taunt: Fresh Brewed Victory",
+            "Taunt: No Sweat!"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/soldier/low/taunt_coffee.vcd"
+            "scenes/player/soldier/low/taunt_coffee.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "[sigh of contentment]"
@@ -20174,6 +20177,7 @@
         "events": [
             "soldier.statue",
             "soldier.taunts02",
+            "soldier_taunt_the_easy_breeze",
             "taunt_soldier_buffoons_bivouac_end_a",
             "taunt_soldier_oneeyedpunt_start"
         ],
@@ -20181,6 +20185,7 @@
             "KilledPlayerVeryManySoldier",
             "MeleeDareSoldier",
             "Taunt: Buffoon's Bivouac",
+            "Taunt: No Sweat!",
             "Taunt: One-Eyed Punt!"
         ],
         "rules": [
@@ -20190,7 +20195,8 @@
         "scenes": [
             "scenes/player/soldier/low/1188.vcd",
             "scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd",
-            "scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd"
+            "scenes/workshop/player/soldier/low/taunt_oneeyed_punt.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Time to inform your next of kin!"
@@ -20282,16 +20288,19 @@
         ],
         "events": [
             "soldier.statue",
-            "soldier.taunts05"
+            "soldier.taunts05",
+            "soldier_taunt_the_easy_breeze"
         ],
         "responses": [
-            "InvulnerableSpeechSoldier"
+            "InvulnerableSpeechSoldier",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "InvulnerableSpeechSoldier"
         ],
         "scenes": [
-            "scenes/player/soldier/low/1191.vcd"
+            "scenes/player/soldier/low/1191.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "I am going to enjoy killing each and every one of you sorry sacks of scum!"
@@ -20309,16 +20318,19 @@
         ],
         "events": [
             "soldier.statue",
-            "soldier.taunts06"
+            "soldier.taunts06",
+            "soldier_taunt_the_easy_breeze"
         ],
         "responses": [
-            "InvulnerableSpeechSoldier"
+            "InvulnerableSpeechSoldier",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "InvulnerableSpeechSoldier"
         ],
         "scenes": [
-            "scenes/player/soldier/low/1194.vcd"
+            "scenes/player/soldier/low/1194.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "You sissified maggot scum have just signed your death warrants!"
@@ -20566,10 +20578,12 @@
         "events": [
             "soldier.profane_puppeteer",
             "soldier.statue",
-            "soldier.taunts14"
+            "soldier.taunts14",
+            "soldier_taunt_the_easy_breeze"
         ],
         "responses": [
             "MeleeDareCombatSoldier",
+            "Taunt: No Sweat!",
             "Taunt: The Profane Puppeteer"
         ],
         "rules": [
@@ -20577,6 +20591,7 @@
         ],
         "scenes": [
             "scenes/player/soldier/low/1203.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd"
         ],
         "state": "used",
@@ -20596,10 +20611,12 @@
         "events": [
             "soldier.profane_puppeteer",
             "soldier.statue",
-            "soldier.taunts15"
+            "soldier.taunts15",
+            "soldier_taunt_the_easy_breeze"
         ],
         "responses": [
             "InvulnerableSpeechSoldier",
+            "Taunt: No Sweat!",
             "Taunt: The Profane Puppeteer"
         ],
         "rules": [
@@ -20607,6 +20624,7 @@
         ],
         "scenes": [
             "scenes/player/soldier/low/1204.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd"
         ],
         "state": "used",

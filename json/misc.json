@@ -11039,6 +11039,7 @@
             "mvm.mothership",
             "player.spawn",
             "psap.null",
+            "taunt_get_well_soon_medic_b",
             "tv.static",
             "weapon_backburner.firerocket",
             "weapon_flamethrower.firerocket",
@@ -11050,6 +11051,7 @@
             "weapon_upgrade.damagebonus4"
         ],
         "responses": [
+            "Taunt: Get Well Soon",
             "Taunt: Kazotsky Kick",
             "Taunt: Skullcracker",
             "Taunt: The Drunken Sailor",
@@ -11065,6 +11067,7 @@
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/heavy/low/taunt_heavy_workout.vcd",
             "scenes/workshop/player/heavy/low/taunt_soviet_strongarm.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance_outro.vcd"
         ],
         "state": "used",
@@ -13502,9 +13505,13 @@
         "events": [
             "concrete_block.impacthard"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -13514,9 +13521,13 @@
         "events": [
             "concrete_block.impacthard"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -13526,9 +13537,13 @@
         "events": [
             "concrete_block.impacthard"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -14450,9 +14465,13 @@
             "pottery.break",
             "pottery.bulletimpact"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -14463,9 +14482,13 @@
             "pottery.break",
             "pottery.bulletimpact"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -14476,9 +14499,13 @@
             "pottery.break",
             "pottery.bulletimpact"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Get Well Soon"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
+        ],
         "state": "missing",
         "transcript": ""
     },
@@ -18652,12 +18679,14 @@
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Killer Joke",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Peace!",
             "Taunt: Shooter's Stakeout",
             "Taunt: Spin-to-Win",
             "Taunt: Straight Shooter Tutor",
             "Taunt: Surgeon's Squeezebox",
             "Taunt: Tailored Terminal",
+            "Taunt: Tex Support",
             "Taunt: Texas Truckin'",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
@@ -18690,6 +18719,7 @@
             "scenes/workshop/player/engineer/low/taunt_commending_clap.vcd",
             "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/engineer/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_truckin_outro.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_critical_fail.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_final_score.vcd",
@@ -18710,6 +18740,7 @@
             "scenes/workshop/player/pyro/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/pyro/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_hot_wheeler.vcd",
@@ -19145,6 +19176,7 @@
             "Taunt: Buffoon's Bivouac",
             "Taunt: Chairholder",
             "Taunt: Cheers!",
+            "Taunt: No Sweat!",
             "Taunt: One-Eyed Punt!",
             "Taunt: Tailored Terminal",
             "Taunt: The Fist Bump",
@@ -19155,6 +19187,7 @@
         "rules": [],
         "scenes": [
             "scenes/workshop/player/engineer/low/taunt_the_fist_bump_action.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_chairholder.vcd",
             "scenes/workshop/player/scout/low/taunt_the_homerunners_hobby.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd",
@@ -22828,6 +22861,7 @@
             "Taunt: Mannrobics",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Peace Out",
             "Taunt: Peace!",
             "Taunt: Roasty Toasty",
@@ -22841,6 +22875,7 @@
             "Taunt: Spin-to-Win",
             "Taunt: Tailored Terminal",
             "Taunt: Teufort Tango",
+            "Taunt: Tex Support",
             "Taunt: Texas Truckin'",
             "Taunt: The Boston Boarder",
             "Taunt: The Critical Fail",
@@ -22906,6 +22941,7 @@
             "scenes/workshop/player/demoman/low/taunt_shanty_shipmate.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action2.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/demoman/low/true_scotsmans_call.vcd",
@@ -22914,12 +22950,14 @@
             "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/engineer/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/engineer/low/taunt_peace.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_truckin.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd",
             "scenes/workshop/player/heavy/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/heavy/low/taunt_soviet_strongarm.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/heavy/low/taunt_unleashed_rage.vcd",
@@ -22930,6 +22968,7 @@
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/taunt_peace.vcd",
             "scenes/workshop/player/medic/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
             "scenes/workshop/player/medic/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/medic/low/taunt_unleashed_rage.vcd",
@@ -22941,6 +22980,7 @@
             "scenes/workshop/player/pyro/low/taunt_roasty_toasty.vcd",
             "scenes/workshop/player/pyro/low/taunt_sear_you_later.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_hot_wheeler_outro.vcd",
             "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
@@ -22962,6 +23002,7 @@
             "scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd",
             "scenes/workshop/player/scout/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/sniper/low/taunt_cheers.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/sniper/low/taunt_unleashed_rage.vcd",
@@ -22977,6 +23018,7 @@
             "scenes/workshop/player/soldier/low/taunt_peace.vcd",
             "scenes/workshop/player/soldier/low/taunt_rocket_jockey_cheer.vcd",
             "scenes/workshop/player/soldier/low/taunt_rocket_jockey_intro.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd",
@@ -22989,6 +23031,7 @@
             "scenes/workshop/player/spy/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/spy/low/taunt_peace.vcd",
             "scenes/workshop/player/spy/low/taunt_the_crypt_creeper_outro.vcd",
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/spy/low/taunt_the_punchline.vcd",
             "scenes/workshop/player/spy/low/taunt_the_scaredycat.vcd",
@@ -23102,6 +23145,7 @@
             "Taunt: Faux-calization",
             "Taunt: Flying Colors",
             "Taunt: Foul Play",
+            "Taunt: Get Well Soon",
             "Taunt: Healthcare Hog",
             "Taunt: Heartbreaker",
             "Taunt: Hippocratic Hypocrite",
@@ -23109,6 +23153,7 @@
             "Taunt: Mannrobics",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Peace!",
             "Taunt: Roar O'War",
             "Taunt: Roasty Toasty",
@@ -23118,6 +23163,7 @@
             "Taunt: Shanty Shipmate",
             "Taunt: Showrunner's Spirit",
             "Taunt: Straight Shooter Tutor",
+            "Taunt: Tex Support",
             "Taunt: Texas Twirl 'Em",
             "Taunt: The Balloonibouncer",
             "Taunt: The Boston Boarder",
@@ -23171,13 +23217,16 @@
             "scenes/workshop/player/demoman/low/taunt_shanty_shipmate.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action2.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/engineer/low/secondrate_sorcery.vcd",
             "scenes/workshop/player/engineer/low/taunt_cheers.vcd",
             "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/engineer/low/taunt_mourning_mercs.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_twirl_em.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/heavy/low/secondrate_sorcery.vcd",
             "scenes/workshop/player/heavy/low/taunt_bear_hug_start.vcd",
@@ -23194,10 +23243,12 @@
             "scenes/workshop/player/medic/low/secondrate_sorcery.vcd",
             "scenes/workshop/player/medic/low/taunt_cheers.vcd",
             "scenes/workshop/player/medic/low/taunt_commending_clap.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/medic/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/medic/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/medic/low/taunt_the_fist_bump_action.vcd",
@@ -23208,6 +23259,7 @@
             "scenes/workshop/player/pyro/low/taunt_cremators_condolences.vcd",
             "scenes/workshop/player/pyro/low/taunt_flying_colors.vcd",
             "scenes/workshop/player/pyro/low/taunt_roasty_toasty.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/scout/low/taunt_chairholder.vcd",
             "scenes/workshop/player/scout/low/taunt_cheers.vcd",
@@ -23217,6 +23269,7 @@
             "scenes/workshop/player/scout/low/taunt_showrunners_spirit.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick01.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/scout/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd",
@@ -23226,6 +23279,7 @@
             "scenes/workshop/player/sniper/low/taunt_peace.vcd",
             "scenes/workshop/player/sniper/low/taunt_straight_shooter_tutor.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_action1.vcd",
             "scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_outro.vcd",
@@ -23242,6 +23296,7 @@
             "scenes/workshop/player/spy/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/spy/low/taunt_the_critical_fail.vcd",
             "scenes/workshop/player/spy/low/taunt_the_crypt_creeper_a2.vcd",
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/spy/low/taunt_the_punchline.vcd",
             "scenes/workshop/player/spy/low/taunt_unleashed_rage.vcd"
@@ -23325,12 +23380,14 @@
             "Taunt: Flippin' Awesome",
             "Taunt: Foul Play",
             "Taunt: Friendly Fire",
+            "Taunt: Get Well Soon",
             "Taunt: Heartbreaker",
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Killer Joke",
             "Taunt: Mannrobics",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Peace Out",
             "Taunt: Peace!",
             "Taunt: Ring King",
@@ -23344,6 +23401,7 @@
             "Taunt: Straight Shooter Tutor",
             "Taunt: Tailored Terminal",
             "Taunt: Teufort Tango",
+            "Taunt: Tex Support",
             "Taunt: Texas Twirl 'Em",
             "Taunt: The Boston Boarder",
             "Taunt: The Critical Fail",
@@ -23390,6 +23448,7 @@
             "scenes/workshop/player/demoman/low/taunt_shanty_shipmate.vcd",
             "scenes/workshop/player/demoman/low/taunt_shanty_shipmate_outro.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/engineer/low/secondrate_sorcery.vcd",
@@ -23398,8 +23457,11 @@
             "scenes/workshop/player/engineer/low/taunt_commending_clap.vcd",
             "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/engineer/low/taunt_peace.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_twirl_em.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd",
@@ -23416,6 +23478,7 @@
             "scenes/workshop/player/heavy/low/taunt_soviet_strongarm.vcd",
             "scenes/workshop/player/heavy/low/taunt_soviet_strongarm_end.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_road_rager_a1.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_road_rager_intro.vcd",
@@ -23426,6 +23489,7 @@
             "scenes/workshop/player/medic/low/taunt_bear_hug.vcd",
             "scenes/workshop/player/medic/low/taunt_cheers.vcd",
             "scenes/workshop/player/medic/low/taunt_commending_clap.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/taunt_killer_joke.vcd",
@@ -23433,6 +23497,7 @@
             "scenes/workshop/player/medic/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/medic/low/taunt_peace.vcd",
             "scenes/workshop/player/medic/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/medic/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
@@ -23465,6 +23530,7 @@
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick01.vcd",
             "scenes/workshop/player/scout/low/taunt_the_boston_boarder_trick02.vcd",
             "scenes/workshop/player/scout/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/scout/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/scout/low/taunt_the_homerunners_hobby.vcd",
@@ -23495,6 +23561,7 @@
             "scenes/workshop/player/soldier/low/taunt_neck_snap_initiator.vcd",
             "scenes/workshop/player/soldier/low/taunt_neck_snap_intro.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/soldier/low/taunt_the_profane_puppeteer.vcd",
@@ -23512,6 +23579,7 @@
             "scenes/workshop/player/spy/low/taunt_the_critical_fail.vcd",
             "scenes/workshop/player/spy/low/taunt_the_crypt_creeper_a2.vcd",
             "scenes/workshop/player/spy/low/taunt_the_crypt_creeper_intro.vcd",
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/spy/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/spy/low/taunt_the_fist_bump_action.vcd",
@@ -24336,6 +24404,7 @@
             "Taunt: Friendly Fire",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Peace!",
             "Taunt: Russian Rubdown",
             "Taunt: Scorcher's Solo",
@@ -24365,6 +24434,7 @@
             "scenes/workshop/player/demoman/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/demoman/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/demoman/low/taunt_peace.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
@@ -24535,10 +24605,12 @@
             "Taunt: Doctor's Defibrillators",
             "Taunt: Drunk Mann's Cannon",
             "Taunt: Flying Colors",
+            "Taunt: Get Well Soon",
             "Taunt: Healthcare Hog",
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Roasty Toasty",
             "Taunt: Texas Twirl 'Em",
             "Taunt: The Balloonibouncer",
@@ -24582,6 +24654,7 @@
             "scenes/workshop/player/demoman/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/engineer/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_twirl_em.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/heavy/low/taunt_commending_clap.vcd",
@@ -24589,6 +24662,7 @@
             "scenes/workshop/player/heavy/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/medic/low/taunt_cheers.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/medic/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/medic/low/tauntdoctors_defibrillators.vcd",
@@ -24652,6 +24726,7 @@
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Roasty Toasty",
             "Taunt: Texas Twirl 'Em",
             "Taunt: The Balloonibouncer",
@@ -24673,8 +24748,10 @@
             "scenes/workshop/player/demoman/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/demoman/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_twirl_em.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_final_score.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_road_rager_a1.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_road_rager_intro.vcd",
@@ -24688,7 +24765,9 @@
             "scenes/workshop/player/pyro/low/spring_rider.vcd",
             "scenes/workshop/player/pyro/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/pyro/low/taunt_roasty_toasty.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_final_score.vcd"
         ],
         "state": "used",
@@ -24703,6 +24782,7 @@
         ],
         "responses": [
             "Taunt: Bucking Bronco",
+            "Taunt: No Sweat!",
             "Taunt: Texas Truckin'",
             "Taunt: The Fist Bump",
             "Taunt: The Scaredy-Cat!",
@@ -24712,6 +24792,7 @@
         "scenes": [
             "scenes/workshop/player/engineer/low/bucking_bronco.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_truckin_outro.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/medic/low/taunt_the_fist_bump.vcd"
@@ -25452,6 +25533,7 @@
             "Taunt: Mannrobics",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Roar O'War",
             "Taunt: Roasty Toasty",
             "Taunt: Rock, Paper, Scissors",
@@ -25580,6 +25662,7 @@
             "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/secondrate_sorcery.vcd",
             "scenes/workshop/player/pyro/low/spring_rider.vcd",
             "scenes/workshop/player/pyro/low/taunt_commending_clap.vcd",
@@ -25598,6 +25681,7 @@
             "scenes/workshop/player/scout/low/taunt_spintowin_a1.vcd",
             "scenes/workshop/player/scout/low/taunt_spintowin_a2.vcd",
             "scenes/workshop/player/scout/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd",
             "scenes/workshop/player/scout/low/taunt_the_trackmans_touchdown.vcd",
             "scenes/workshop/player/scout/low/taunt_unleashed_rage.vcd",
@@ -25621,6 +25705,7 @@
             "scenes/workshop/player/spy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/spy/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/spy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_the_fist_bump.vcd",
             "scenes/workshop/player/spy/low/taunt_the_punchline.vcd",
             "scenes/workshop/player/spy/low/taunt_the_scaredycat.vcd",
@@ -25757,6 +25842,7 @@
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Killer Joke",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Russian Rubdown",
             "Taunt: Showrunner's Spirit",
             "Taunt: Tailored Terminal",
@@ -25798,6 +25884,7 @@
             "scenes/workshop/player/medic/low/taunt_commending_clap.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/medic/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/pyro/low/spring_rider.vcd",
@@ -25951,6 +26038,7 @@
             "HeavyTauntPrimary",
             "SoldierTauntBanner",
             "SpyTauntMelee",
+            "Taunt: Tex Support",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -25971,6 +26059,7 @@
             "scenes/player/soldier/low/taunt02_v2.vcd",
             "scenes/player/spy/low/taunt03_v1.vcd",
             "scenes/player/spy/low/taunt03_v2.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
             "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
         ],
         "state": "used",
@@ -26655,7 +26744,8 @@
         "responses": [
             "SoldierTauntCowMangler",
             "SoldierTauntMelee",
-            "Taunt: Rock, Paper, Scissors"
+            "Taunt: Rock, Paper, Scissors",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "SoldierTauntCowMangler",
@@ -26672,7 +26762,8 @@
             "scenes/player/soldier/low/taunt_rps_rock_win.vcd",
             "scenes/player/soldier/low/taunt_rps_rock_win_noinit.vcd",
             "scenes/player/soldier/low/taunt_rps_scissors_win.vcd",
-            "scenes/player/soldier/low/taunt_rps_scissors_win_noinit.vcd"
+            "scenes/player/soldier/low/taunt_rps_scissors_win_noinit.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": ""
@@ -26802,6 +26893,7 @@
             "Taunt: Bear Hug",
             "Taunt: Kazotsky Kick",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: The Fist Bump"
         ],
         "rules": [
@@ -26812,13 +26904,18 @@
             "scenes/player/sniper/low/taunt_russian.vcd",
             "scenes/player/soldier/low/taunt05.vcd",
             "scenes/workshop/player/engineer/low/taunt_bear_hug.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_bare_knuckle_beatdown.vcd",
             "scenes/workshop/player/heavy/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/medic/low/taunt_the_fist_bump_action.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_bear_hug.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/soldier/low/taunt_neck_snap.vcd",
             "scenes/workshop/player/soldier/low/taunt_neck_snap_intro.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/spy/low/taunt_neck_snap.vcd"
         ],
         "state": "used",
@@ -27039,10 +27136,12 @@
         "responses": [
             "Taunt: Buffoon's Bivouac",
             "Taunt: Chairholder",
-            "Taunt: Luxury Lounge"
+            "Taunt: Luxury Lounge",
+            "Taunt: Tex Support"
         ],
         "rules": [],
         "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
             "scenes/workshop/player/scout/low/taunt_chairholder_outro.vcd",
             "scenes/workshop/player/soldier/low/taunt_buffoons_bivouac.vcd",
             "scenes/workshop/player/soldier/low/taunt_buffoons_bivouac_action2.vcd",
@@ -29343,6 +29442,7 @@
             "taunt.workoutfoot1"
         ],
         "responses": [
+            "Taunt: Get Well Soon",
             "Taunt: Healthcare Hog",
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Killer Joke",
@@ -29356,6 +29456,7 @@
             "scenes/workshop/player/heavy/low/taunt_heavy_workout.vcd",
             "scenes/workshop/player/heavy/low/taunt_heavy_workout_end.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/scout/low/taunt_healthcarehog.vcd"
@@ -29372,6 +29473,7 @@
         ],
         "responses": [
             "Taunt: Bear Hug",
+            "Taunt: Get Well Soon",
             "Taunt: Healthcare Hog",
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Tailored Terminal",
@@ -29385,6 +29487,7 @@
             "scenes/workshop/player/heavy/low/taunt_bear_hug.vcd",
             "scenes/workshop/player/heavy/low/taunt_heavy_workout.vcd",
             "scenes/workshop/player/heavy/low/taunt_heavy_workout_end.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/pyro/low/taunt_bear_hug.vcd",
             "scenes/workshop/player/scout/low/taunt_healthcarehog.vcd",
@@ -29432,11 +29535,13 @@
             "Taunt: Chairholder",
             "Taunt: Neck Snap",
             "Taunt: Russian Rubdown",
+            "Taunt: Tex Support",
             "Taunt: The Russian Arms Race"
         ],
         "rules": [],
         "scenes": [
             "scenes/workshop/player/demoman/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd",
             "scenes/workshop/player/heavy/low/taunt_heavy_workout_end.vcd",
             "scenes/workshop/player/heavy/low/tauntrussian_rubdown_outro.vcd",
             "scenes/workshop/player/scout/low/taunt_chairholder.vcd",
@@ -29470,12 +29575,14 @@
             "taunt.workouthand1"
         ],
         "responses": [
+            "Taunt: Get Well Soon",
             "Taunt: Neck Snap",
             "Taunt: The Russian Arms Race"
         ],
         "rules": [],
         "scenes": [
             "scenes/workshop/player/heavy/low/taunt_heavy_workout.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/soldier/low/taunt_neck_snap_initiator.vcd"
         ],
         "state": "used",
@@ -29941,6 +30048,7 @@
             "Taunt: Foul Play",
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
+            "Taunt: No Sweat!",
             "Taunt: Roar O'War",
             "Taunt: Shanty Shipmate",
             "Taunt: The Critical Fail",
@@ -29964,6 +30072,7 @@
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_cheers.vcd",
@@ -30003,6 +30112,7 @@
             "Taunt: Dead Mann's Drink",
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
+            "Taunt: No Sweat!",
             "Taunt: Roar O'War",
             "Taunt: Shanty Shipmate",
             "Taunt: The Critical Fail",
@@ -30025,6 +30135,7 @@
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_mourning_mercs.vcd",
@@ -30059,6 +30170,7 @@
             "Taunt: Barrel Roll",
             "Taunt: Bear Hug",
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: Shanty Shipmate",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
@@ -30077,6 +30189,7 @@
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_bear_hug.vcd",
@@ -30105,6 +30218,7 @@
             "Taunt: Cheers!",
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
+            "Taunt: No Sweat!",
             "Taunt: Roar O'War",
             "Taunt: Shanty Shipmate",
             "Taunt: The Critical Fail",
@@ -30127,8 +30241,10 @@
             "scenes/workshop/player/demoman/low/taunt_shipwheel.vcd",
             "scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/demoman/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_cheers.vcd",
             "scenes/workshop/player/heavy/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/medic/low/taunt_killer_joke.vcd",
@@ -30267,6 +30383,7 @@
         ],
         "responses": [
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: Shanty Shipmate",
             "Taunt: Texas Truckin'",
             "Taunt: The Critical Fail",
@@ -30279,6 +30396,7 @@
             "scenes/workshop/player/demoman/low/taunt_shanty_shipmate_outro.vcd",
             "scenes/workshop/player/engineer/low/taunt_texas_truckin.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/heavy/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd"
@@ -30606,6 +30724,7 @@
             "Taunt: Cheers!",
             "Taunt: Crushing Defeat",
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
             "Taunt: The Mannbulance!",
@@ -30619,6 +30738,7 @@
             "scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance_outro.vcd"
         ],
@@ -30635,6 +30755,7 @@
             "Taunt: Cheers!",
             "Taunt: Crushing Defeat",
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
             "Taunt: The Mannbulance!",
@@ -30648,6 +30769,7 @@
             "scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance_outro.vcd"
         ],
@@ -30664,6 +30786,7 @@
             "Taunt: Cheers!",
             "Taunt: Crushing Defeat",
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
             "Taunt: The Mannbulance!",
@@ -30677,6 +30800,7 @@
             "scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance_outro.vcd"
         ],
@@ -30693,6 +30817,7 @@
             "Taunt: Cheers!",
             "Taunt: Crushing Defeat",
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
             "Taunt: The Mannbulance!",
@@ -30706,6 +30831,7 @@
             "scenes/workshop/player/heavy/low/taunt_crushing_headache.vcd",
             "scenes/workshop/player/heavy/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/heavy/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance.vcd",
             "scenes/workshop/player/medic/low/taunt_the_mannbulance_outro.vcd"
         ],
@@ -30795,6 +30921,7 @@
         ],
         "responses": [
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: The Critical Fail",
             "Taunt: The Scaredy-Cat!",
             "Taunt: Time Out Therapy",
@@ -30806,6 +30933,7 @@
             "scenes/player/medic/low/taunt_yetipunch.vcd",
             "scenes/workshop/player/medic/low/taunt_killer_joke.vcd",
             "scenes/workshop/player/medic/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/medic/low/taunt_time_out_therapy.vcd",
             "scenes/workshop/player/medic/low/taunt_time_out_therapy_outro.vcd",
@@ -30895,6 +31023,7 @@
         ],
         "responses": [
             "Taunt: Cheers!",
+            "Taunt: No Sweat!",
             "Taunt: Scorcher's Solo",
             "Taunt: The Critical Fail",
             "Taunt: The Drunken Sailor",
@@ -30908,6 +31037,7 @@
             "scenes/workshop/player/pyro/low/taunt_scorchers_solo.vcd",
             "scenes/workshop/player/pyro/low/taunt_scorchers_solo_outro.vcd",
             "scenes/workshop/player/pyro/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
             "scenes/workshop/player/scout/low/taunt_cheers.vcd"
         ],
@@ -30982,6 +31112,7 @@
             "Taunt: Killer Joke",
             "Taunt: Mourning Mercs",
             "Taunt: Neck Snap",
+            "Taunt: No Sweat!",
             "Taunt: Showrunner's Spirit",
             "Taunt: The Scaredy-Cat!",
             "Taunt: Yeti Punch"
@@ -30997,6 +31128,7 @@
             "scenes/workshop/player/sniper/low/taunt_commending_clap.vcd",
             "scenes/workshop/player/sniper/low/taunt_mourning_mercs.vcd",
             "scenes/workshop/player/sniper/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_scaredycat.vcd",
             "scenes/workshop/player/soldier/low/taunt_killer_joke.vcd"
         ],
@@ -31067,6 +31199,7 @@
         ],
         "responses": [
             "Taunt: Killer Joke",
+            "Taunt: No Sweat!",
             "Taunt: Shooter's Stakeout",
             "Taunt: The Critical Fail",
             "Taunt: The Fist Bump",
@@ -31076,7 +31209,9 @@
         "scenes": [
             "scenes/player/sniper/low/taunt_yetipunch.vcd",
             "scenes/workshop/player/medic/low/taunt_killer_joke.vcd",
+            "scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_critical_fail.vcd",
+            "scenes/workshop/player/sniper/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/sniper/low/taunt_the_fist_bump_action.vcd",
             "scenes/workshop/player/sniper/low/tauntshooters_stakeout_outro.vcd"
         ],
@@ -31184,13 +31319,15 @@
             "taunt.yetistandeesoldierstep"
         ],
         "responses": [
+            "Taunt: No Sweat!",
             "Taunt: Unleashed Rage",
             "Taunt: Yeti Punch"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/soldier/low/taunt_yetipunch.vcd",
-            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd"
+            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": ""
@@ -31202,13 +31339,15 @@
             "taunt.yetistandeesoldierstep"
         ],
         "responses": [
+            "Taunt: No Sweat!",
             "Taunt: Unleashed Rage",
             "Taunt: Yeti Punch"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/soldier/low/taunt_yetipunch.vcd",
-            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd"
+            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": ""
@@ -31222,14 +31361,17 @@
         ],
         "responses": [
             "Taunt: Friendly Fire",
+            "Taunt: No Sweat!",
             "Taunt: Unleashed Rage",
             "Taunt: Yeti Punch"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/soldier/low/taunt_yetipunch.vcd",
+            "scenes/workshop/player/heavy/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/pyro/low/taunt_friendly_fire.vcd",
-            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd"
+            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": ""
@@ -31241,13 +31383,15 @@
             "taunt.yetistandeesoldierstep"
         ],
         "responses": [
+            "Taunt: No Sweat!",
             "Taunt: Unleashed Rage",
             "Taunt: Yeti Punch"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/soldier/low/taunt_yetipunch.vcd",
-            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd"
+            "scenes/workshop/player/pyro/low/taunt_unleashed_rage.vcd",
+            "scenes/workshop/player/soldier/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": ""
@@ -31437,11 +31581,17 @@
     "sound/replay/cameracontrolerror.wav": {
         "base_name": "cameracontrolerror",
         "criteria": [],
-        "events": [],
-        "responses": [],
+        "events": [
+            "tex_support_error_screen"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
         "rules": [],
-        "scenes": [],
-        "state": "unused",
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
         "transcript": ""
     },
     "sound/replay/cameracontrolmodeentered.wav": {

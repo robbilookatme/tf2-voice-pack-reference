@@ -332,18 +332,21 @@
             ]
         ],
         "events": [
-            "medic.autodejectedtie01"
+            "medic.autodejectedtie01",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
             "PlayerStalemateMedic",
-            "RejectedDuelMedic"
+            "RejectedDuelMedic",
+            "Taunt: Get Well Soon"
         ],
         "rules": [
             "PlayerStalemateMedic",
             "RejectedDuelMedic"
         ],
         "scenes": [
-            "scenes/player/medic/low/531.vcd"
+            "scenes/player/medic/low/531.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
         ],
         "state": "used",
         "transcript": "Zis... is unacceptable!"
@@ -412,12 +415,14 @@
             ]
         ],
         "events": [
-            "medic.autodejectedtie04"
+            "medic.autodejectedtie04",
+            "taunt_get_well_soon_medic_b"
         ],
         "responses": [
             "PlayerKilledCapperMedic",
             "PlayerStalemateMedic",
-            "RejectedDuelMedic"
+            "RejectedDuelMedic",
+            "Taunt: Get Well Soon"
         ],
         "rules": [
             "PlayerKilledCapperMedic",
@@ -425,7 +430,8 @@
             "RejectedDuelMedic"
         ],
         "scenes": [
-            "scenes/player/medic/low/1222.vcd"
+            "scenes/player/medic/low/1222.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
         ],
         "state": "used",
         "transcript": "Schweinhunds!"
@@ -445,11 +451,15 @@
         ],
         "events": [
             "medic.autodejectedtie05",
-            "medic_taunt_the_final_score_medic_medic_autodejectedtie05"
+            "medic_taunt_the_easy_breeze_yawn",
+            "medic_taunt_the_final_score_medic_medic_autodejectedtie05",
+            "taunt_get_well_soon_medic_b"
         ],
         "responses": [
             "MedicJarateHit",
             "PlayerStalemateMedic",
+            "Taunt: Get Well Soon",
+            "Taunt: No Sweat!",
             "Taunt: The Final Score"
         ],
         "rules": [
@@ -458,6 +468,8 @@
         ],
         "scenes": [
             "scenes/player/medic/low/1223.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd",
             "scenes/workshop/player/medic/low/taunt_the_final_score.vcd"
         ],
         "state": "used",
@@ -3665,18 +3677,21 @@
             ]
         ],
         "events": [
-            "medic.jeers02"
+            "medic.jeers02",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
             "PlayerJeersMedic",
-            "PlayerSuddenDeathMedic"
+            "PlayerSuddenDeathMedic",
+            "Taunt: Get Well Soon"
         ],
         "rules": [
             "PlayerJeersMedic",
             "PlayerSuddenDeathMedic"
         ],
         "scenes": [
-            "scenes/player/medic/low/593.vcd"
+            "scenes/player/medic/low/593.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
         ],
         "state": "used",
         "transcript": "Iz zere a point to your lives?"
@@ -4457,12 +4472,14 @@
             "medic.laughshort03",
             "medic.taunt_doctors_defibrillators_outro",
             "medic_taunt_heartbreaker_voice_c",
+            "taunt_get_well_soon_medic_b",
             "taunt_medic_medbottle_voice_b",
             "taunt_yeti_medic"
         ],
         "responses": [
             "PlayerKilledDominatingMedic",
             "Taunt: Doctor's Defibrillators",
+            "Taunt: Get Well Soon",
             "Taunt: Heartbreaker",
             "Taunt: Hippocratic Hypocrite",
             "Taunt: Yeti Smash"
@@ -4474,6 +4491,7 @@
         "scenes": [
             "scenes/player/medic/low/1230.vcd",
             "scenes/player/medic/low/yeti_taunt.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
             "scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd",
             "scenes/workshop/player/medic/low/tauntdoctors_defibrillators.vcd"
@@ -6310,10 +6328,12 @@
             ]
         ],
         "events": [
-            "medic_mvm_wave_end04"
+            "medic_mvm_wave_end04",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
             "MvMWaveLoseMedic",
+            "Taunt: Get Well Soon",
             "Taunt: Mourning Mercs"
         ],
         "rules": [
@@ -6321,6 +6341,7 @@
         ],
         "scenes": [
             "scenes/player/medic/low/4166.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_mourning_mercs.vcd"
         ],
         "state": "used",
@@ -6337,16 +6358,19 @@
             ]
         ],
         "events": [
-            "medic_mvm_wave_end05"
+            "medic_mvm_wave_end05",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
-            "MvMWaveLoseMedic"
+            "MvMWaveLoseMedic",
+            "Taunt: Get Well Soon"
         ],
         "rules": [
             "MvMWaveLoseMedic"
         ],
         "scenes": [
-            "scenes/player/medic/low/4167.vcd"
+            "scenes/player/medic/low/4167.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd"
         ],
         "state": "used",
         "transcript": "Ach, ve deserve to lose."
@@ -9275,11 +9299,13 @@
         ],
         "events": [
             "medic.specialcompleted01",
-            "medic_taunt_heartbreaker_voice_c"
+            "medic_taunt_heartbreaker_voice_c",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
             "KilledPlayerMedic",
             "MedicTauntPrimary",
+            "Taunt: Get Well Soon",
             "Taunt: Heartbreaker"
         ],
         "rules": [
@@ -9291,6 +9317,7 @@
         "scenes": [
             "scenes/player/medic/low/645.vcd",
             "scenes/player/medic/low/taunt01_vocal04.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd"
         ],
         "state": "used",
@@ -9379,11 +9406,13 @@
         ],
         "events": [
             "medic.specialcompleted03",
-            "medic_taunt_heartbreaker_voice_c"
+            "medic_taunt_heartbreaker_voice_c",
+            "medic_taunt_the_easy_breeze"
         ],
         "responses": [
             "InvulnerableSpeechCombatMedic",
-            "Taunt: Heartbreaker"
+            "Taunt: Heartbreaker",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "InvulnerableSpeechCombatMedic",
@@ -9391,7 +9420,8 @@
         ],
         "scenes": [
             "scenes/player/medic/low/647.vcd",
-            "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd"
+            "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Ze healing leaves little time for ze hurting."
@@ -9563,17 +9593,20 @@
         ],
         "events": [
             "medic.specialcompleted08",
-            "spy_taunt_fauxcolization_a"
+            "spy_taunt_fauxcolization_a",
+            "taunt_get_well_soon_medic_a"
         ],
         "responses": [
             "PlayerKilledObjectMedic",
-            "Taunt: Faux-calization"
+            "Taunt: Faux-calization",
+            "Taunt: Get Well Soon"
         ],
         "rules": [
             "PlayerKilledObjectMedic"
         ],
         "scenes": [
             "scenes/player/medic/low/654.vcd",
+            "scenes/workshop/player/medic/low/taunt_get_well_soon.vcd",
             "scenes/workshop/player/spy/low/taunt_fauxcalization.vcd"
         ],
         "state": "used",
@@ -9617,11 +9650,13 @@
             ]
         ],
         "events": [
-            "medic.specialcompleted09"
+            "medic.specialcompleted09",
+            "medic_taunt_the_easy_breeze"
         ],
         "responses": [
             "KilledPlayerVeryManyMedic",
-            "MedicTauntPrimary"
+            "MedicTauntPrimary",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerMedic",
@@ -9632,7 +9667,8 @@
         ],
         "scenes": [
             "scenes/player/medic/low/655.vcd",
-            "scenes/player/medic/low/taunt01_vocal03.vcd"
+            "scenes/player/medic/low/taunt01_vocal03.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Zat vas doktor-assisted homicide!"
@@ -9725,11 +9761,13 @@
         ],
         "events": [
             "medic.specialcompleted11",
+            "medic_taunt_the_easy_breeze",
             "taunt_medic_aerobic_shared_a"
         ],
         "responses": [
             "KilledPlayerVeryManyMedic",
-            "Taunt: Mannrobics"
+            "Taunt: Mannrobics",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerMedic",
@@ -9737,7 +9775,8 @@
         ],
         "scenes": [
             "scenes/player/medic/low/652.vcd",
-            "scenes/player/medic/low/taunt_aerobic_a.vcd"
+            "scenes/player/medic/low/taunt_aerobic_a.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Can you feel ze Schadenfreude?"
@@ -9766,11 +9805,13 @@
         ],
         "events": [
             "medic.specialcompleted12",
-            "medic_taunt_heartbreaker_voice_c"
+            "medic_taunt_heartbreaker_voice_c",
+            "medic_taunt_the_easy_breeze"
         ],
         "responses": [
             "KilledPlayerManyMedic",
-            "Taunt: Heartbreaker"
+            "Taunt: Heartbreaker",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerManyMedic",
@@ -9778,7 +9819,8 @@
         ],
         "scenes": [
             "scenes/player/medic/low/651.vcd",
-            "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd"
+            "scenes/workshop/player/medic/low/taunt_heartbreaker.vcd",
+            "scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Haha! Vhat a bloodbazh!"

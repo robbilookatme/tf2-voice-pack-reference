@@ -70,9 +70,9 @@ Transcription:,I am charged!,,Responses:,"['MedicChargeReady', 'PlayerChargeRead
 Your Line:,,,Rules:,"['MedicChargeReady', 'PlayerChargeReadyMedic']"
 ,,,Criteria:,"[['ConceptMedicChargeReady', 'IsMedic'], ['ConceptPlayerChargeReady', 'IsMedic']]"
 
-Filename:,medic_autodejectedtie01,,Events:,['medic.autodejectedtie01']
-Full Path:,sound/vo/medic_autodejectedtie01.mp3,,Scenes:,['scenes/player/medic/low/531.vcd']
-Transcription:,Zis... is unacceptable!,,Responses:,"['PlayerStalemateMedic', 'RejectedDuelMedic']"
+Filename:,medic_autodejectedtie01,,Events:,"['medic.autodejectedtie01', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_autodejectedtie01.mp3,,Scenes:,"['scenes/player/medic/low/531.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd']"
+Transcription:,Zis... is unacceptable!,,Responses:,"['PlayerStalemateMedic', 'RejectedDuelMedic', 'Taunt: Get Well Soon']"
 Your Line:,,,Rules:,"['PlayerStalemateMedic', 'RejectedDuelMedic']"
 ,,,Criteria:,"[['ConceptDuelRejected', 'IsMedic'], ['ConceptPlayerStalemate', 'IsMedic']]"
 
@@ -88,15 +88,15 @@ Transcription:,Dawww...,,Responses:,['PlayerStalemateMedic']
 Your Line:,,,Rules:,['PlayerStalemateMedic']
 ,,,Criteria:,"[['ConceptPlayerStalemate', 'IsMedic']]"
 
-Filename:,medic_autodejectedtie04,,Events:,['medic.autodejectedtie04']
-Full Path:,sound/vo/medic_autodejectedtie04.mp3,,Scenes:,['scenes/player/medic/low/1222.vcd']
-Transcription:,Schweinhunds!,,Responses:,"['PlayerKilledCapperMedic', 'PlayerStalemateMedic', 'RejectedDuelMedic']"
+Filename:,medic_autodejectedtie04,,Events:,"['medic.autodejectedtie04', 'taunt_get_well_soon_medic_b']"
+Full Path:,sound/vo/medic_autodejectedtie04.mp3,,Scenes:,"['scenes/player/medic/low/1222.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd']"
+Transcription:,Schweinhunds!,,Responses:,"['PlayerKilledCapperMedic', 'PlayerStalemateMedic', 'RejectedDuelMedic', 'Taunt: Get Well Soon']"
 Your Line:,,,Rules:,"['PlayerKilledCapperMedic', 'PlayerStalemateMedic', 'RejectedDuelMedic']"
 ,,,Criteria:,"[['ConceptCapBlocked', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptDuelRejected', 'IsMedic'], ['ConceptPlayerStalemate', 'IsMedic']]"
 
-Filename:,medic_autodejectedtie05,,Events:,"['medic.autodejectedtie05', 'medic_taunt_the_final_score_medic_medic_autodejectedtie05']"
-Full Path:,sound/vo/medic_autodejectedtie05.mp3,,Scenes:,"['scenes/player/medic/low/1223.vcd', 'scenes/workshop/player/medic/low/taunt_the_final_score.vcd']"
-Transcription:,Awwww...,,Responses:,"['MedicJarateHit', 'PlayerStalemateMedic', 'Taunt: The Final Score']"
+Filename:,medic_autodejectedtie05,,Events:,"['medic.autodejectedtie05', 'medic_taunt_the_easy_breeze_yawn', 'medic_taunt_the_final_score_medic_medic_autodejectedtie05', 'taunt_get_well_soon_medic_b']"
+Full Path:,sound/vo/medic_autodejectedtie05.mp3,,Scenes:,"['scenes/player/medic/low/1223.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/medic/low/taunt_the_final_score.vcd']"
+Transcription:,Awwww...,,Responses:,"['MedicJarateHit', 'PlayerStalemateMedic', 'Taunt: Get Well Soon', 'Taunt: No Sweat!', 'Taunt: The Final Score']"
 Your Line:,,,Rules:,"['MedicJarateHit', 'PlayerStalemateMedic']"
 ,,,Criteria:,"[['ConceptJarateHit', 'IsMedic', '50PercentChance'], ['ConceptPlayerStalemate', 'IsMedic']]"
 
@@ -580,9 +580,9 @@ Transcription:,Fess...,,Responses:,"['PlayerJeersMedic', 'PlayerSuddenDeathMedic
 Your Line:,,,Rules:,"['PlayerJeersMedic', 'PlayerSuddenDeathMedic']"
 ,,,Criteria:,"[['ConceptPlayerJeers', 'IsMedic'], ['ConceptPlayerSuddenDeathStart', 'IsMedic']]"
 
-Filename:,medic_jeers02,,Events:,['medic.jeers02']
-Full Path:,sound/vo/medic_jeers02.mp3,,Scenes:,['scenes/player/medic/low/593.vcd']
-Transcription:,Iz zere a point to your lives?,,Responses:,"['PlayerJeersMedic', 'PlayerSuddenDeathMedic']"
+Filename:,medic_jeers02,,Events:,"['medic.jeers02', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_jeers02.mp3,,Scenes:,"['scenes/player/medic/low/593.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd']"
+Transcription:,Iz zere a point to your lives?,,Responses:,"['PlayerJeersMedic', 'PlayerSuddenDeathMedic', 'Taunt: Get Well Soon']"
 Your Line:,,,Rules:,"['PlayerJeersMedic', 'PlayerSuddenDeathMedic']"
 ,,,Criteria:,"[['ConceptPlayerJeers', 'IsMedic'], ['ConceptPlayerSuddenDeathStart', 'IsMedic']]"
 
@@ -718,9 +718,9 @@ Transcription:,(Short laugh 2),,Responses:,"['PlayerTauntsMedic', 'Taunt: Heartb
 Your Line:,,,Rules:,['PlayerPositiveMedic']
 ,,,Criteria:,"[['ConceptPlayerPositive', 'IsMedic']]"
 
-Filename:,medic_laughshort03,,Events:,"['medic.laughshort03', 'medic.taunt_doctors_defibrillators_outro', 'medic_taunt_heartbreaker_voice_c', 'taunt_medic_medbottle_voice_b', 'taunt_yeti_medic']"
-Full Path:,sound/vo/medic_laughshort03.mp3,,Scenes:,"['scenes/player/medic/low/1230.vcd', 'scenes/player/medic/low/yeti_taunt.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd', 'scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd', 'scenes/workshop/player/medic/low/tauntdoctors_defibrillators.vcd']"
-Transcription:,(Short laugh),,Responses:,"['PlayerKilledDominatingMedic', ""Taunt: Doctor's Defibrillators"", 'Taunt: Heartbreaker', 'Taunt: Hippocratic Hypocrite', 'Taunt: Yeti Smash']"
+Filename:,medic_laughshort03,,Events:,"['medic.laughshort03', 'medic.taunt_doctors_defibrillators_outro', 'medic_taunt_heartbreaker_voice_c', 'taunt_get_well_soon_medic_b', 'taunt_medic_medbottle_voice_b', 'taunt_yeti_medic']"
+Full Path:,sound/vo/medic_laughshort03.mp3,,Scenes:,"['scenes/player/medic/low/1230.vcd', 'scenes/player/medic/low/yeti_taunt.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd', 'scenes/workshop/player/medic/low/taunt_hippocratic_hypocrite.vcd', 'scenes/workshop/player/medic/low/tauntdoctors_defibrillators.vcd']"
+Transcription:,(Short laugh),,Responses:,"['PlayerKilledDominatingMedic', ""Taunt: Doctor's Defibrillators"", 'Taunt: Get Well Soon', 'Taunt: Heartbreaker', 'Taunt: Hippocratic Hypocrite', 'Taunt: Yeti Smash']"
 Your Line:,,,Rules:,"['KilledPlayerMedic', 'PlayerKilledDominatingMedic']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsMedic', 'IsDominated', 'AppliesContext:MedicKillSpeech:1:10', 'AppliesContext:IsDominating:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
@@ -1000,9 +1000,9 @@ Transcription:,"Ve did it, Kamerad!",,Responses:,"['KilledPlayerAssistAutoMedic'
 Your Line:,,,Rules:,"['KilledPlayerAssistAutoMedic', 'KilledPlayerAssistMedic']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsMedic', 'IsBeingHealed', 'IsARecentKill', 'KilledPlayerDelay', '20PercentChance', 'MedicNotAssistSpeech', 'AppliesContext:MedicAssistSpeech:1:20'], ['ConceptPlayerThanks', 'IsMedic', 'IsARecentKill', 'KilledPlayerDelay', 'MedicNotAssistSpeech', 'AppliesContext:MedicAssistSpeech:1:20']]"
 
-Filename:,medic_specialcompleted01,,Events:,"['medic.specialcompleted01', 'medic_taunt_heartbreaker_voice_c']"
-Full Path:,sound/vo/medic_specialcompleted01.mp3,,Scenes:,"['scenes/player/medic/low/645.vcd', 'scenes/player/medic/low/taunt01_vocal04.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd']"
-Transcription:,"[Quietly] ""Did zat sting?"" [Loudly] ""SAW-ry!""",,Responses:,"['KilledPlayerMedic', 'MedicTauntPrimary', 'Taunt: Heartbreaker']"
+Filename:,medic_specialcompleted01,,Events:,"['medic.specialcompleted01', 'medic_taunt_heartbreaker_voice_c', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_specialcompleted01.mp3,,Scenes:,"['scenes/player/medic/low/645.vcd', 'scenes/player/medic/low/taunt01_vocal04.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd']"
+Transcription:,"[Quietly] ""Did zat sting?"" [Loudly] ""SAW-ry!""",,Responses:,"['KilledPlayerMedic', 'MedicTauntPrimary', 'Taunt: Get Well Soon', 'Taunt: Heartbreaker']"
 Your Line:,,,Rules:,"['KilledPlayerMedic', 'MedicTauntBust', 'MedicTauntHealArrow', 'MedicTauntPlayerPrimary']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHealArrow'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHippocrates'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsSyringe']]"
 
@@ -1012,9 +1012,9 @@ Transcription:,Ze healing is not as revarding as ze hurting.,,Responses:,"['Invu
 Your Line:,,,Rules:,"['InvulnerableSpeechCombatMedic', 'KilledPlayerMedic', 'KilledPlayerVeryManyMedic']"
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsMedic', 'IsInvulnerable', 'WeaponIsNotMediGun', 'MedicNotInvulnerableSpeech', 'AppliesContext:MedicInvulnerableSpeech:1:30'], ['ConceptKilledPlayer', 'IsVeryManyRecentKills', '50PercentChance', 'KilledPlayerDelay', 'MedicNotKillSpeech', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
-Filename:,medic_specialcompleted03,,Events:,"['medic.specialcompleted03', 'medic_taunt_heartbreaker_voice_c']"
-Full Path:,sound/vo/medic_specialcompleted03.mp3,,Scenes:,"['scenes/player/medic/low/647.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd']"
-Transcription:,Ze healing leaves little time for ze hurting.,,Responses:,"['InvulnerableSpeechCombatMedic', 'Taunt: Heartbreaker']"
+Filename:,medic_specialcompleted03,,Events:,"['medic.specialcompleted03', 'medic_taunt_heartbreaker_voice_c', 'medic_taunt_the_easy_breeze']"
+Full Path:,sound/vo/medic_specialcompleted03.mp3,,Scenes:,"['scenes/player/medic/low/647.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd', 'scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Ze healing leaves little time for ze hurting.,,Responses:,"['InvulnerableSpeechCombatMedic', 'Taunt: Heartbreaker', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['InvulnerableSpeechCombatMedic', 'KilledPlayerMedic']"
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsMedic', 'IsInvulnerable', 'WeaponIsNotMediGun', 'MedicNotInvulnerableSpeech', 'AppliesContext:MedicInvulnerableSpeech:1:30'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
@@ -1042,15 +1042,15 @@ Transcription:,Good to go!,,Responses:,"['InvulnerableSpeechCombatMedic', 'Playe
 Your Line:,,,Rules:,"['InvulnerableSpeechCombatMedic', 'KilledPlayerMedic', 'PlayerKilledObjectMedic']"
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsMedic', 'IsInvulnerable', 'WeaponIsNotMediGun', 'MedicNotInvulnerableSpeech', 'AppliesContext:MedicInvulnerableSpeech:1:30'], ['ConceptKilledObject', 'IsMedic', '30PercentChance', 'IsARecentKill', 'AppliesContext:MedicKillSpeechObject:1:30'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
-Filename:,medic_specialcompleted08,,Events:,"['medic.specialcompleted08', 'spy_taunt_fauxcolization_a']"
-Full Path:,sound/vo/medic_specialcompleted08.mp3,,Scenes:,"['scenes/player/medic/low/654.vcd', 'scenes/workshop/player/spy/low/taunt_fauxcalization.vcd']"
-Transcription:,Did ze Fräuleins have zeir Mittelschmerz?,,Responses:,"['PlayerKilledObjectMedic', 'Taunt: Faux-calization']"
+Filename:,medic_specialcompleted08,,Events:,"['medic.specialcompleted08', 'spy_taunt_fauxcolization_a', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_specialcompleted08.mp3,,Scenes:,"['scenes/player/medic/low/654.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/spy/low/taunt_fauxcalization.vcd']"
+Transcription:,Did ze Fräuleins have zeir Mittelschmerz?,,Responses:,"['PlayerKilledObjectMedic', 'Taunt: Faux-calization', 'Taunt: Get Well Soon']"
 Your Line:,,,Rules:,['PlayerKilledObjectMedic']
 ,,,Criteria:,"[['ConceptKilledObject', 'IsMedic', '30PercentChance', 'IsARecentKill', 'AppliesContext:MedicKillSpeechObject:1:30']]"
 
-Filename:,medic_specialcompleted09,,Events:,['medic.specialcompleted09']
-Full Path:,sound/vo/medic_specialcompleted09.mp3,,Scenes:,"['scenes/player/medic/low/655.vcd', 'scenes/player/medic/low/taunt01_vocal03.vcd']"
-Transcription:,Zat vas doktor-assisted homicide!,,Responses:,"['KilledPlayerVeryManyMedic', 'MedicTauntPrimary']"
+Filename:,medic_specialcompleted09,,Events:,"['medic.specialcompleted09', 'medic_taunt_the_easy_breeze']"
+Full Path:,sound/vo/medic_specialcompleted09.mp3,,Scenes:,"['scenes/player/medic/low/655.vcd', 'scenes/player/medic/low/taunt01_vocal03.vcd', 'scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Zat vas doktor-assisted homicide!,,Responses:,"['KilledPlayerVeryManyMedic', 'MedicTauntPrimary', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['KilledPlayerMedic', 'KilledPlayerVeryManyMedic', 'MedicTauntBust', 'MedicTauntHealArrow', 'MedicTauntPlayerPrimary']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsVeryManyRecentKills', '50PercentChance', 'KilledPlayerDelay', 'MedicNotKillSpeech', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHealArrow'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHippocrates'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsSyringe']]"
 
@@ -1060,15 +1060,15 @@ Transcription:,Oops! Zat vas not Medizin!,,Responses:,"['KilledPlayerVeryManyMed
 Your Line:,,,Rules:,"['KilledPlayerMedic', 'KilledPlayerVeryManyMedic', 'MedicTauntBust', 'MedicTauntHealArrow', 'MedicTauntPlayerPrimary']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsVeryManyRecentKills', '50PercentChance', 'KilledPlayerDelay', 'MedicNotKillSpeech', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHealArrow'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsHippocrates'], ['ConceptPlayerTaunt', 'IsMedic', 'WeaponIsSyringe']]"
 
-Filename:,medic_specialcompleted11,,Events:,"['medic.specialcompleted11', 'taunt_medic_aerobic_shared_a']"
-Full Path:,sound/vo/medic_specialcompleted11.mp3,,Scenes:,"['scenes/player/medic/low/652.vcd', 'scenes/player/medic/low/taunt_aerobic_a.vcd']"
-Transcription:,Can you feel ze Schadenfreude?,,Responses:,"['KilledPlayerVeryManyMedic', 'Taunt: Mannrobics']"
+Filename:,medic_specialcompleted11,,Events:,"['medic.specialcompleted11', 'medic_taunt_the_easy_breeze', 'taunt_medic_aerobic_shared_a']"
+Full Path:,sound/vo/medic_specialcompleted11.mp3,,Scenes:,"['scenes/player/medic/low/652.vcd', 'scenes/player/medic/low/taunt_aerobic_a.vcd', 'scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Can you feel ze Schadenfreude?,,Responses:,"['KilledPlayerVeryManyMedic', 'Taunt: Mannrobics', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['KilledPlayerMedic', 'KilledPlayerVeryManyMedic']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsVeryManyRecentKills', '50PercentChance', 'KilledPlayerDelay', 'MedicNotKillSpeech', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
-Filename:,medic_specialcompleted12,,Events:,"['medic.specialcompleted12', 'medic_taunt_heartbreaker_voice_c']"
-Full Path:,sound/vo/medic_specialcompleted12.mp3,,Scenes:,"['scenes/player/medic/low/651.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd']"
-Transcription:,Haha! Vhat a bloodbazh!,,Responses:,"['KilledPlayerManyMedic', 'Taunt: Heartbreaker']"
+Filename:,medic_specialcompleted12,,Events:,"['medic.specialcompleted12', 'medic_taunt_heartbreaker_voice_c', 'medic_taunt_the_easy_breeze']"
+Full Path:,sound/vo/medic_specialcompleted12.mp3,,Scenes:,"['scenes/player/medic/low/651.vcd', 'scenes/workshop/player/medic/low/taunt_heartbreaker.vcd', 'scenes/workshop/player/medic/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Haha! Vhat a bloodbazh!,,Responses:,"['KilledPlayerManyMedic', 'Taunt: Heartbreaker', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,"['KilledPlayerManyMedic', 'KilledPlayerMedic']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsManyRecentKills', '30PercentChance', 'KilledPlayerDelay', 'MedicNotKillSpeech', 'IsMedic', 'AppliesContext:MedicKillSpeech:1:10'], ['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'MedicNotKillSpeech', 'MedicNotKillSpeechMelee', 'IsMedic', 'AppliesContext:MedicKillSpeechMelee:1:10']]"
 
@@ -1768,15 +1768,15 @@ Transcription:,(Hysterical laughter) Death to robots!,,Responses:,['MvMWaveWinMe
 Your Line:,,,Rules:,['MvMWaveWinMedic']
 ,,,Criteria:,"[['ConceptMvMWaveWin', '50PercentChance', 'IsMvMDefender', 'IsMedic']]"
 
-Filename:,medic_mvm_wave_end04,,Events:,['medic_mvm_wave_end04']
-Full Path:,sound/vo/medic_mvm_wave_end04.mp3,,Scenes:,"['scenes/player/medic/low/4166.vcd', 'scenes/workshop/player/medic/low/taunt_mourning_mercs.vcd']"
-Transcription:,"Oh, zhis is not gut.",,Responses:,"['MvMWaveLoseMedic', 'Taunt: Mourning Mercs']"
+Filename:,medic_mvm_wave_end04,,Events:,"['medic_mvm_wave_end04', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_mvm_wave_end04.mp3,,Scenes:,"['scenes/player/medic/low/4166.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd', 'scenes/workshop/player/medic/low/taunt_mourning_mercs.vcd']"
+Transcription:,"Oh, zhis is not gut.",,Responses:,"['MvMWaveLoseMedic', 'Taunt: Get Well Soon', 'Taunt: Mourning Mercs']"
 Your Line:,,,Rules:,['MvMWaveLoseMedic']
 ,,,Criteria:,"[['ConceptMvMWaveLose', '50PercentChance', 'IsMvMDefender', 'IsMedic']]"
 
-Filename:,medic_mvm_wave_end05,,Events:,['medic_mvm_wave_end05']
-Full Path:,sound/vo/medic_mvm_wave_end05.mp3,,Scenes:,['scenes/player/medic/low/4167.vcd']
-Transcription:,"Ach, ve deserve to lose.",,Responses:,['MvMWaveLoseMedic']
+Filename:,medic_mvm_wave_end05,,Events:,"['medic_mvm_wave_end05', 'taunt_get_well_soon_medic_a']"
+Full Path:,sound/vo/medic_mvm_wave_end05.mp3,,Scenes:,"['scenes/player/medic/low/4167.vcd', 'scenes/workshop/player/medic/low/taunt_get_well_soon.vcd']"
+Transcription:,"Ach, ve deserve to lose.",,Responses:,"['MvMWaveLoseMedic', 'Taunt: Get Well Soon']"
 Your Line:,,,Rules:,['MvMWaveLoseMedic']
 ,,,Criteria:,"[['ConceptMvMWaveLose', '50PercentChance', 'IsMvMDefender', 'IsMedic']]"
 

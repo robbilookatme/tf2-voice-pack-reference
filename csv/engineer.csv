@@ -214,9 +214,9 @@ Transcription:,Whoooohou!,,Responses:,"['EngineerTauntPrimary', 'PlayerCheersEng
 Your Line:,,,Rules:,"['EngineerTauntPlayerPrimary', 'EngineerTauntPlayerRescueRanger', 'EngineerTauntPomson', 'PlayerCheersEngineer', 'PlayerKilledCapperEngineer']"
 ,,,Criteria:,"[['ConceptCapBlocked', 'IsEngineer', 'AppliesContext:EngineerKillSpeech:1:10'], ['ConceptPlayerCheers', 'IsEngineer'], ['ConceptPlayerTaunt', 'IsEngineer', 'WeaponIsPomson'], ['ConceptPlayerTaunt', 'IsEngineer', 'WeaponIsRescueRanger'], ['ConceptPlayerTaunt', 'IsEngineer', 'WeaponIsShotgunPrimary']]"
 
-Filename:,engineer_cheers03,,Events:,"['engineer.cheers03', 'engineer_taunt_flag']"
-Full Path:,sound/vo/engineer_cheers03.mp3,,Scenes:,"['scenes/player/engineer/low/42.vcd', 'scenes/workshop/player/engineer/low/taunt_flying_colors.vcd']"
-Transcription:,Job well done!,,Responses:,"['PlayerCheersEngineer', 'PlayerKilledCapperEngineer', 'Taunt: Flying Colors']"
+Filename:,engineer_cheers03,,Events:,"['engineer.cheers03', 'engineer_taunt_flag', 'tex_support_voice_error_c']"
+Full Path:,sound/vo/engineer_cheers03.mp3,,Scenes:,"['scenes/player/engineer/low/42.vcd', 'scenes/workshop/player/engineer/low/taunt_flying_colors.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,Job well done!,,Responses:,"['PlayerCheersEngineer', 'PlayerKilledCapperEngineer', 'Taunt: Flying Colors', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,"['PlayerCheersEngineer', 'PlayerKilledCapperEngineer']"
 ,,,Criteria:,"[['ConceptCapBlocked', 'IsEngineer', 'AppliesContext:EngineerKillSpeech:1:10'], ['ConceptPlayerCheers', 'IsEngineer']]"
 
@@ -916,9 +916,9 @@ Transcription:,Pow!,,Responses:,"['EngySwingFistStart', 'Taunt: Texan Trickshot'
 Your Line:,,,Rules:,['EngySwingFistStart']
 ,,,Criteria:,"[['ConceptFireWeapon', 'WeaponIsRobotArm', 'IsEngineer', 'EngineerNotKillSpeech', 'IsNotDominating', 'IsNotEngyFistSwung', 'AppliesContext:EngyFistSwung:1:20']]"
 
-Filename:,engineer_gunslingerpunch02,,Events:,"['engineer_gunslingerpunch02', 'engineer_taunt_texan_trickshot_engineer_gunslingerpunch02']"
-Full Path:,sound/vo/engineer_gunslingerpunch02.mp3,,Scenes:,"['scenes/player/engineer/low/3590.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
-Transcription:,Bam!,,Responses:,"['EngySwingFistStart', 'Taunt: Texan Trickshot']"
+Filename:,engineer_gunslingerpunch02,,Events:,"['engineer_gunslingerpunch02', 'engineer_taunt_texan_trickshot_engineer_gunslingerpunch02', 'tex_support_voice_error_c']"
+Full Path:,sound/vo/engineer_gunslingerpunch02.mp3,,Scenes:,"['scenes/player/engineer/low/3590.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
+Transcription:,Bam!,,Responses:,"['EngySwingFistStart', 'Taunt: Tex Support', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,['EngySwingFistStart']
 ,,,Criteria:,"[['ConceptFireWeapon', 'WeaponIsRobotArm', 'IsEngineer', 'EngineerNotKillSpeech', 'IsNotDominating', 'IsNotEngyFistSwung', 'AppliesContext:EngyFistSwung:1:20']]"
 
@@ -940,9 +940,9 @@ Transcription:,Haaaa!,,Responses:,['EngySwingFist']
 Your Line:,,,Rules:,['EngySwingFist']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'KilledPlayerDelay', 'WeaponIsRobotArm', 'IsEngyFistSwung', 'IsEngineer', 'WeaponIsNotMiniSentrygun', 'EngineerNotKillSpeechMelee', 'AppliesContext:EngineerKillSpeechMelee:1:20']]"
 
-Filename:,engineer_gunslingertriplepunchfinal03,,Events:,['engineer_gunslingertriplepunchfinal03']
-Full Path:,sound/vo/engineer_gunslingertriplepunchfinal03.mp3,,Scenes:,['scenes/player/engineer/low/3592.vcd']
-Transcription:,Aargh!,,Responses:,['EngySwingFist']
+Filename:,engineer_gunslingertriplepunchfinal03,,Events:,"['engineer_gunslingertriplepunchfinal03', 'tex_support_voice_error_b']"
+Full Path:,sound/vo/engineer_gunslingertriplepunchfinal03.mp3,,Scenes:,"['scenes/player/engineer/low/3592.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,Aargh!,,Responses:,"['EngySwingFist', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,['EngySwingFist']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'KilledPlayerDelay', 'WeaponIsRobotArm', 'IsEngyFistSwung', 'IsEngineer', 'WeaponIsNotMiniSentrygun', 'EngineerNotKillSpeechMelee', 'AppliesContext:EngineerKillSpeechMelee:1:20']]"
 
@@ -1072,9 +1072,9 @@ Transcription:,"Ah, good night, Irene!",,Responses:,"['PlayerJeersEngineer', 'Pl
 Your Line:,,,Rules:,"['PlayerJeersEngineer', 'PlayerKilledForRevengeEngineer', 'PlayerSuddenDeathEngineer']"
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsEngineer', 'IsRevenge', 'AppliesContext:EngineerKillSpeech:1:10', 'AppliesContext:IsDominating:1:10'], ['ConceptPlayerJeers', 'IsEngineer'], ['ConceptPlayerSuddenDeathStart', 'IsEngineer']]"
 
-Filename:,engineer_laughevil01,,Events:,"['engie_taunt_commending_clap_b', 'engineer.laughevil01']"
-Full Path:,sound/vo/engineer_laughevil01.mp3,,Scenes:,"['scenes/player/engineer/low/100.vcd', 'scenes/player/engineer/low/taunt_yetipunch.vcd', 'scenes/workshop/player/engineer/low/taunt_commending_clap.vcd']"
-Transcription:,(Evil Laughter 1),,Responses:,"['PlayerKilledForRevengeEngineer', 'Taunt: Commending Clap', 'Taunt: Yeti Punch']"
+Filename:,engineer_laughevil01,,Events:,"['engie_taunt_commending_clap_b', 'engineer.laughevil01', 'tex_support_voice_error_c']"
+Full Path:,sound/vo/engineer_laughevil01.mp3,,Scenes:,"['scenes/player/engineer/low/100.vcd', 'scenes/player/engineer/low/taunt_yetipunch.vcd', 'scenes/workshop/player/engineer/low/taunt_commending_clap.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,(Evil Laughter 1),,Responses:,"['PlayerKilledForRevengeEngineer', 'Taunt: Commending Clap', 'Taunt: Tex Support', 'Taunt: Yeti Punch']"
 Your Line:,,,Rules:,['PlayerKilledForRevengeEngineer']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsEngineer', 'IsRevenge', 'AppliesContext:EngineerKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
@@ -1216,9 +1216,9 @@ Transcription:,"On me, Doc!",,Responses:,['MedicFollowEngineer']
 Your Line:,,,Rules:,['MedicFollowEngineer']
 ,,,Criteria:,"[['ConceptPlayerMedic', 'IsOnMedic', 'IsEngineer', 'IsNotCrossHairEnemy', 'NotLowHealth', 'EngineerIsNotStillonFire', 'AppliesContext:EngineerKillSpeech:1:10']]"
 
-Filename:,engineer_meleedare01,,Events:,"['engineer_meleedare01', 'engineer_taunt_bumpkins_banjo_intro', 'engineer_taunt_bumpkins_banjo_yells']"
-Full Path:,sound/vo/engineer_meleedare01.mp3,,Scenes:,"['scenes/player/engineer/low/3619.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd']"
-Transcription:,Let's do this Texas style.,,Responses:,"['InvulnerableSpeechEngineer', 'MeleeDareCombatEngineer', 'MeleeDareEngineer', 'Taunt: The Dueling Banjo']"
+Filename:,engineer_meleedare01,,Events:,"['engineer_meleedare01', 'engineer_taunt_bumpkins_banjo_intro', 'engineer_taunt_bumpkins_banjo_yells', 'tex_support_voice_intro']"
+Full Path:,sound/vo/engineer_meleedare01.mp3,,Scenes:,"['scenes/player/engineer/low/3619.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support.vcd']"
+Transcription:,Let's do this Texas style.,,Responses:,"['InvulnerableSpeechEngineer', 'MeleeDareCombatEngineer', 'MeleeDareEngineer', 'Taunt: Tex Support', 'Taunt: The Dueling Banjo']"
 Your Line:,,,Rules:,"['InvulnerableSpeechEngineer', 'MeleeDareCombatEngineer', 'MeleeDareCombatEngineerSlinger', 'MeleeDareEngineer']"
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsEngineer', 'IsInvulnerable', 'EngineerNotInvulnerableSpeech', 'AppliesContext:EngineerInvulnerableSpeech:1:30'], ['ConceptPlayerBattleCry', 'IsWeaponMelee', 'IsEngineer', 'IsCrosshairEnemy'], ['ConceptPlayerBattleCry', 'WeaponIsRobotArm', 'IsEngineer', 'IsCrosshairEnemy'], ['ConceptRequestDuel', 'IsEngineer']]"
 
@@ -1276,9 +1276,9 @@ Transcription:,"Aw, shucks.",,Responses:,"['PlayerLostPointEngineer', 'PlayerNeg
 Your Line:,,,Rules:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsEngineer'], ['ConceptPlayerNegative', 'IsEngineer']]"
 
-Filename:,engineer_negativevocalization03,,Events:,['engineer.negativevocalization03']
-Full Path:,sound/vo/engineer_negativevocalization03.mp3,,Scenes:,"['scenes/player/engineer/low/119.vcd', 'scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd']"
-Transcription:,Damnit!,,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer', 'Taunt: Unleashed Rage']"
+Filename:,engineer_negativevocalization03,,Events:,"['engineer.negativevocalization03', 'tex_support_voice_error_a']"
+Full Path:,sound/vo/engineer_negativevocalization03.mp3,,Scenes:,"['scenes/player/engineer/low/119.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd']"
+Transcription:,Damnit!,,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer', 'Taunt: Tex Support', 'Taunt: Unleashed Rage']"
 Your Line:,,,Rules:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsEngineer'], ['ConceptPlayerNegative', 'IsEngineer']]"
 
@@ -1318,15 +1318,15 @@ Transcription:,"[Loud, angry, and frustruated sigh]",,Responses:,"['PlayerLostPo
 Your Line:,,,Rules:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsEngineer'], ['ConceptPlayerNegative', 'IsEngineer']]"
 
-Filename:,engineer_negativevocalization10,,Events:,['engineer.negativevocalization10']
-Full Path:,sound/vo/engineer_negativevocalization10.mp3,,Scenes:,['scenes/player/engineer/low/1341.vcd']
-Transcription:,"Dagnabit, damnit!",,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
+Filename:,engineer_negativevocalization10,,Events:,"['engineer.negativevocalization10', 'tex_support_voice_error_b']"
+Full Path:,sound/vo/engineer_negativevocalization10.mp3,,Scenes:,"['scenes/player/engineer/low/1341.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,"Dagnabit, damnit!",,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsEngineer'], ['ConceptPlayerNegative', 'IsEngineer']]"
 
-Filename:,engineer_negativevocalization11,,Events:,['engineer.negativevocalization11']
-Full Path:,sound/vo/engineer_negativevocalization11.mp3,,Scenes:,"['scenes/player/engineer/low/1342.vcd', 'scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd']"
-Transcription:,"Damn, dagnabit!",,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer', 'Taunt: Unleashed Rage']"
+Filename:,engineer_negativevocalization11,,Events:,"['engineer.negativevocalization11', 'tex_support_voice_error_b']"
+Full Path:,sound/vo/engineer_negativevocalization11.mp3,,Scenes:,"['scenes/player/engineer/low/1342.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd']"
+Transcription:,"Damn, dagnabit!",,Responses:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer', 'Taunt: Tex Support', 'Taunt: Unleashed Rage']"
 Your Line:,,,Rules:,"['PlayerLostPointEngineer', 'PlayerNegativeEngineer']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsEngineer'], ['ConceptPlayerNegative', 'IsEngineer']]"
 
@@ -1456,9 +1456,9 @@ Transcription:,(Grunt 1),,Responses:,"['PlayerPainEngineer', 'PlayerStillOnFireE
 Your Line:,,,Rules:,"['PlayerPainEngineer', 'PlayerStillOnFireEngineer']"
 ,,,Criteria:,"[['ConceptFire', 'IsEngineer', 'EngineerIsStillonFire', 'IsNotDominating', 'AppliesContext:EngineerOnFire:1:7'], ['ConceptPain', 'IsEngineer', 'IsNotDominating']]"
 
-Filename:,engineer_painsharp02,,Events:,"['engineer.explosiondeath', 'engineer.painsharp02', 'taunt_burstchester_engineer_pain']"
-Full Path:,sound/vo/engineer_painsharp02.mp3,,Scenes:,"['scenes/player/engineer/low/137.vcd', 'scenes/player/engineer/low/1931.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd']"
-Transcription:,(Grunt 2),,Responses:,"['PlayerPainEngineer', 'PlayerStillOnFireEngineer', 'Taunt: Burstchester']"
+Filename:,engineer_painsharp02,,Events:,"['engineer.explosiondeath', 'engineer.painsharp02', 'taunt_burstchester_engineer_pain', 'tex_support_voice_error_a']"
+Full Path:,sound/vo/engineer_painsharp02.mp3,,Scenes:,"['scenes/player/engineer/low/137.vcd', 'scenes/player/engineer/low/1931.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,(Grunt 2),,Responses:,"['PlayerPainEngineer', 'PlayerStillOnFireEngineer', 'Taunt: Burstchester', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,"['PlayerPainEngineer', 'PlayerStillOnFireEngineer']"
 ,,,Criteria:,"[['ConceptFire', 'IsEngineer', 'EngineerIsStillonFire', 'IsNotDominating', 'AppliesContext:EngineerOnFire:1:7'], ['ConceptPain', 'IsEngineer', 'IsNotDominating']]"
 
@@ -1492,9 +1492,9 @@ Transcription:,(Grunt 7),,Responses:,"['PlayerPainEngineer', 'Taunt: Burstcheste
 Your Line:,,,Rules:,['PlayerPainEngineer']
 ,,,Criteria:,"[['ConceptPain', 'IsEngineer', 'IsNotDominating']]"
 
-Filename:,engineer_painsharp08,,Events:,"['engineer.explosiondeath', 'engineer.painsharp08', 'taunt_burstchester_engineer_pain']"
-Full Path:,sound/vo/engineer_painsharp08.mp3,,Scenes:,"['scenes/player/engineer/low/1253.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd']"
-Transcription:,(Grunt 8),,Responses:,"['PlayerPainEngineer', 'Taunt: Burstchester']"
+Filename:,engineer_painsharp08,,Events:,"['engineer.explosiondeath', 'engineer.painsharp08', 'taunt_burstchester_engineer_pain', 'tex_support_voice_error_a']"
+Full Path:,sound/vo/engineer_painsharp08.mp3,,Scenes:,"['scenes/player/engineer/low/1253.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,(Grunt 8),,Responses:,"['PlayerPainEngineer', 'Taunt: Burstchester', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,['PlayerPainEngineer']
 ,,,Criteria:,"[['ConceptPain', 'IsEngineer', 'IsNotDominating']]"
 
@@ -1744,21 +1744,21 @@ Transcription:,Alrighty then.,,Responses:,['PlayerYesEngineer']
 Your Line:,,,Rules:,['PlayerYesEngineer']
 ,,,Criteria:,"[['ConceptPlayerYes', 'IsEngineer']]"
 
-Filename:,engineer_taunts01,,Events:,"['engineer.taunts01', 'engineer_taunt_texan_trickshot_engineer_taunts05']"
-Full Path:,sound/vo/taunts/engineer_taunts01.mp3,,Scenes:,"['scenes/player/engineer/low/163.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
-Transcription:,"I'm gonna beat you like a rented mule, boy.",,Responses:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'Taunt: Texan Trickshot']"
+Filename:,engineer_taunts01,,Events:,"['engineer.taunts01', 'engineer_taunt_texan_trickshot_engineer_taunts05', 'engineer_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/engineer_taunts01.mp3,,Scenes:,"['scenes/player/engineer/low/163.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']"
+Transcription:,"I'm gonna beat you like a rented mule, boy.",,Responses:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'Taunt: No Sweat!', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'MeleeDareCombatEngineerSlinger']"
 ,,,Criteria:,"[['ConceptIAcceptDuel', 'IsEngineer'], ['ConceptPlayerBattleCry', 'IsWeaponMelee', 'IsEngineer', 'IsCrosshairEnemy'], ['ConceptPlayerBattleCry', 'WeaponIsRobotArm', 'IsEngineer', 'IsCrosshairEnemy']]"
 
-Filename:,engineer_taunts02,,Events:,"['engineer.taunts02', 'engineer_taunt_texan_trickshot_engineer_taunts05']"
-Full Path:,sound/vo/taunts/engineer_taunts02.mp3,,Scenes:,"['scenes/player/engineer/low/164.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
-Transcription:,You ladies shoulda' oughta' brought some menfolk with ya.,,Responses:,"['PlayerKilledForRevengeEngineer', 'Taunt: Texan Trickshot']"
+Filename:,engineer_taunts02,,Events:,"['engineer.taunts02', 'engineer_taunt_texan_trickshot_engineer_taunts05', 'engineer_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/engineer_taunts02.mp3,,Scenes:,"['scenes/player/engineer/low/164.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']"
+Transcription:,You ladies shoulda' oughta' brought some menfolk with ya.,,Responses:,"['PlayerKilledForRevengeEngineer', 'Taunt: No Sweat!', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,['PlayerKilledForRevengeEngineer']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsEngineer', 'IsRevenge', 'AppliesContext:EngineerKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,engineer_taunts03,,Events:,"['engineer.taunts03', 'engineer_taunt_texan_trickshot_engineer_taunts05']"
-Full Path:,sound/vo/taunts/engineer_taunts03.mp3,,Scenes:,"['scenes/player/engineer/low/166.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
-Transcription:,"I'm gonna tear you down, junior!",,Responses:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'Taunt: Texan Trickshot']"
+Filename:,engineer_taunts03,,Events:,"['engineer.taunts03', 'engineer_taunt_texan_trickshot_engineer_taunts05', 'engineer_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/engineer_taunts03.mp3,,Scenes:,"['scenes/player/engineer/low/166.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']"
+Transcription:,"I'm gonna tear you down, junior!",,Responses:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'Taunt: No Sweat!', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,"['AcceptedDuelEngineer', 'MeleeDareCombatEngineer', 'MeleeDareCombatEngineerSlinger']"
 ,,,Criteria:,"[['ConceptIAcceptDuel', 'IsEngineer'], ['ConceptPlayerBattleCry', 'IsWeaponMelee', 'IsEngineer', 'IsCrosshairEnemy'], ['ConceptPlayerBattleCry', 'WeaponIsRobotArm', 'IsEngineer', 'IsCrosshairEnemy']]"
 
@@ -1768,9 +1768,9 @@ Transcription:,"I'm done playin' games with you, boy.",,Responses:,['PlayerKille
 Your Line:,,,Rules:,['PlayerKilledForRevengeEngineer']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsEngineer', 'IsRevenge', 'AppliesContext:EngineerKillSpeech:1:10', 'AppliesContext:IsDominating:1:10']]"
 
-Filename:,engineer_taunts05,,Events:,"['engineer.taunts05', 'engineer_taunt_texan_trickshot_engineer_taunts05']"
-Full Path:,sound/vo/taunts/engineer_taunts05.mp3,,Scenes:,"['scenes/player/engineer/low/167.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd']"
-Transcription:,You're all about to have a real bad day!,,Responses:,"['EngyCritsReady', 'Taunt: Texan Trickshot']"
+Filename:,engineer_taunts05,,Events:,"['engineer.taunts05', 'engineer_taunt_texan_trickshot_engineer_taunts05', 'engineer_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/engineer_taunts05.mp3,,Scenes:,"['scenes/player/engineer/low/167.vcd', 'scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd', 'scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']"
+Transcription:,You're all about to have a real bad day!,,Responses:,"['EngyCritsReady', 'Taunt: No Sweat!', 'Taunt: Texan Trickshot']"
 Your Line:,,,Rules:,"['EngyCritsReady', 'EngyCritsReady2', 'EngyCritsReady2Festive', 'EngyCritsReadyFestive', 'InvulnerableSpeechEngineer']"
 ,,,Criteria:,"[['ConceptFireWeapon', 'IsEngineer', 'IsInvulnerable', 'EngineerNotInvulnerableSpeech', 'AppliesContext:EngineerInvulnerableSpeech:1:30'], ['ConceptLostObject', 'IsSentryGun', 'IsEngineer', 'IsMiniSentryKill', 'WeaponIsFestiveFrontierJustice', 'EngineerNotKillSpeech', 'AppliesContext:EngineerKillSpeech:1:10'], ['ConceptLostObject', 'IsSentryGun', 'IsEngineer', 'IsMiniSentryKill', 'WeaponIsFrontierJustice', 'EngineerNotKillSpeech', 'AppliesContext:EngineerKillSpeech:1:10'], ['ConceptLostObject', 'IsSentryGun', 'IsEngineer', 'IsSentryKill', 'WeaponIsFestiveFrontierJustice', 'EngineerNotKillSpeech', 'AppliesContext:EngineerKillSpeech:1:10'], ['ConceptLostObject', 'IsSentryGun', 'IsEngineer', 'IsSentryKill', 'WeaponIsFrontierJustice', 'EngineerNotKillSpeech', 'AppliesContext:EngineerKillSpeech:1:10']]"
 
@@ -2452,9 +2452,9 @@ Transcription:,"[glugging] ""Ahhh!""",,Responses:,['Taunt: Rancho Relaxo']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_guzzle_03,,Events:,"['engy_taunt_killertime_4_drink', 'sniper.taunt_shooters_stake_drink', 'taunt.demopoopeddeckdrink']"
-Full Path:,sound/vo/taunts/engy/eng_guzzle_03.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a1.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd', 'scenes/workshop/player/sniper/low/tauntshooters_stakeout.vcd']"
-Transcription:,[loud slurp],,Responses:,"['Taunt: Rancho Relaxo', ""Taunt: Shooter's Stakeout"", 'Taunt: The Drunken Sailor', 'Taunt: The Pooped Deck']"
+Filename:,eng_guzzle_03,,Events:,"['engy_taunt_killertime_4_drink', 'sniper.taunt_shooters_stake_drink', 'taunt.demopoopeddeckdrink', 'tex_support_voice_coffee_a']"
+Full Path:,sound/vo/taunts/engy/eng_guzzle_03.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/demoman/low/taunt_shipwheel_action1.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a1.vcd', 'scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/sniper/low/tauntshooters_stakeout.vcd']"
+Transcription:,[loud slurp],,Responses:,"['Taunt: Rancho Relaxo', ""Taunt: Shooter's Stakeout"", 'Taunt: Tex Support', 'Taunt: The Drunken Sailor', 'Taunt: The Pooped Deck']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2464,9 +2464,9 @@ Transcription:,,,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_guzzle_05,,Events:,"['engineer_taunt_cheers', 'engy_taunt_killertime_4_3_ahhh']"
-Full Path:,sound/vo/taunts/engy/eng_guzzle_05.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/engineer/low/taunt_cheers.vcd']"
-Transcription:,Ahhhh!,,Responses:,"['Taunt: Cheers!', 'Taunt: Rancho Relaxo']"
+Filename:,eng_guzzle_05,,Events:,"['engineer_taunt_cheers', 'engineer_taunt_the_easy_breeze_yawn', 'engy_taunt_killertime_4_3_ahhh']"
+Full Path:,sound/vo/taunts/engy/eng_guzzle_05.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/engineer/low/taunt_cheers.vcd', 'scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd']"
+Transcription:,Ahhhh!,,Responses:,"['Taunt: Cheers!', 'Taunt: No Sweat!', 'Taunt: Rancho Relaxo']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2740,15 +2740,15 @@ Transcription:,Ha! All right!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt:
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_flip_end_01,,Events:,"['eng_taunt_dosido_start_rand', 'eng_taunt_flip_random_waiting']"
-Full Path:,sound/vo/taunts/engy/eng_taunt_flip_end_01.mp3,,Scenes:,"['scenes/player/engineer/low/flip_start.vcd', 'scenes/player/engineer/low/taunt_aerobic_b.vcd', 'scenes/player/engineer/low/taunt_dosido_dance00.vcd', 'scenes/player/engineer/low/taunt_dosido_dance01.vcd', 'scenes/player/engineer/low/taunt_vehicle_allclass.vcd']"
-Transcription:,Giddyup!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Mannrobics', 'Taunt: Square Dance', 'Taunt: The Victory Lap']"
+Filename:,eng_taunt_flip_end_01,,Events:,"['eng_taunt_dosido_start_rand', 'eng_taunt_flip_random_waiting', 'tex_support_voice_coffee_b']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_flip_end_01.mp3,,Scenes:,"['scenes/player/engineer/low/flip_start.vcd', 'scenes/player/engineer/low/taunt_aerobic_b.vcd', 'scenes/player/engineer/low/taunt_dosido_dance00.vcd', 'scenes/player/engineer/low/taunt_dosido_dance01.vcd', 'scenes/player/engineer/low/taunt_vehicle_allclass.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd']"
+Transcription:,Giddyup!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Mannrobics', 'Taunt: Square Dance', 'Taunt: Tex Support', 'Taunt: The Victory Lap']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_flip_end_04,,Events:,['eng_taunt_flip_random_flipthrowantic']
-Full Path:,sound/vo/taunts/engy/eng_taunt_flip_end_04.mp3,,Scenes:,['scenes/player/engineer/low/flip_success_initiator1.vcd']
-Transcription:,Giddyup!,,Responses:,"[""Taunt: Flippin' Awesome""]"
+Filename:,eng_taunt_flip_end_04,,Events:,"['eng_taunt_flip_random_flipthrowantic', 'tex_support_voice_coffee_b']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_flip_end_04.mp3,,Scenes:,"['scenes/player/engineer/low/flip_success_initiator1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd']"
+Transcription:,Giddyup!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Tex Support']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2782,9 +2782,9 @@ Transcription:,Get up there!,,Responses:,"[""Taunt: Flippin' Awesome""]"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_flip_fun_01,,Events:,"['eng_taunt_flip_random_flipflipping', 'engineer_bucking_bronco_taunt_start', 'engineer_bucking_bronco_taunt_yells_short', 'engineer_taunt_bumpkins_banjo_yells', 'taunt_killer_joke_engineer']"
-Full Path:,sound/vo/taunts/engy/eng_taunt_flip_fun_01.mp3,,Scenes:,"['scenes/player/engineer/low/flip_success_receiver1.vcd', 'scenes/workshop/player/engineer/low/bucking_bronco.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd', 'scenes/workshop/player/engineer/low/taunt_killer_joke.vcd']"
-Transcription:,Woooo!,,Responses:,"['Taunt: Bucking Bronco', ""Taunt: Flippin' Awesome"", 'Taunt: Killer Joke', 'Taunt: The Dueling Banjo']"
+Filename:,eng_taunt_flip_fun_01,,Events:,"['eng_taunt_flip_random_flipflipping', 'engineer_bucking_bronco_taunt_start', 'engineer_bucking_bronco_taunt_yells_short', 'engineer_taunt_bumpkins_banjo_yells', 'taunt_killer_joke_engineer', 'tex_support_voice_coffee_b']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_flip_fun_01.mp3,,Scenes:,"['scenes/player/engineer/low/flip_success_receiver1.vcd', 'scenes/workshop/player/engineer/low/bucking_bronco.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd', 'scenes/workshop/player/engineer/low/taunt_killer_joke.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd']"
+Transcription:,Woooo!,,Responses:,"['Taunt: Bucking Bronco', ""Taunt: Flippin' Awesome"", 'Taunt: Killer Joke', 'Taunt: Tex Support', 'Taunt: The Dueling Banjo']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2842,9 +2842,9 @@ Transcription:,Get a foot in!,,Responses:,"[""Taunt: Flippin' Awesome""]"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_head_end_07,,Events:,"['eng_taunt_headbutt_success_recover_1', 'engineer.scardy_cat_b', 'engy_taunt_neck_snap_05', 'taunt_burstchester_engineer_02', 'taunt_yeti_engineer']"
-Full Path:,sound/vo/taunts/engy/eng_taunt_head_end_07.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_headbutt_success.vcd', 'scenes/player/engineer/low/yeti_taunt.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd', 'scenes/workshop/player/engineer/low/taunt_neck_snap.vcd', 'scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd']"
-Transcription:,Whoo!,,Responses:,"['Taunt: Burstchester', 'Taunt: Neck Snap', 'Taunt: Skullcracker', 'Taunt: The Scaredy-Cat!', 'Taunt: Yeti Smash']"
+Filename:,eng_taunt_head_end_07,,Events:,"['eng_taunt_headbutt_success_recover_1', 'engineer.scardy_cat_b', 'engy_taunt_neck_snap_05', 'taunt_burstchester_engineer_02', 'taunt_yeti_engineer', 'tex_support_voice_coffee_b']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_head_end_07.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_headbutt_success.vcd', 'scenes/player/engineer/low/yeti_taunt.vcd', 'scenes/workshop/player/engineer/low/taunt_burstchester.vcd', 'scenes/workshop/player/engineer/low/taunt_neck_snap.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd']"
+Transcription:,Whoo!,,Responses:,"['Taunt: Burstchester', 'Taunt: Neck Snap', 'Taunt: Skullcracker', 'Taunt: Tex Support', 'Taunt: The Scaredy-Cat!', 'Taunt: Yeti Smash']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2860,9 +2860,9 @@ Transcription:,All right!,,Responses:,"['Taunt: Skullcracker', ""Taunt: Texas Tr
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_int_02,,Events:,"['eng_taunt_flip_random_waiting', 'engineer_taunt_bumpkins_banjo_intro']"
-Full Path:,sound/vo/taunts/engy/eng_taunt_int_02.mp3,,Scenes:,"['scenes/player/engineer/low/flip_start.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd']"
-Transcription:,Let's do this!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: The Dueling Banjo']"
+Filename:,eng_taunt_int_02,,Events:,"['eng_taunt_flip_random_waiting', 'engineer_taunt_bumpkins_banjo_intro', 'tex_support_voice_intro']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_int_02.mp3,,Scenes:,"['scenes/player/engineer/low/flip_start.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support.vcd']"
+Transcription:,Let's do this!,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Tex Support', 'Taunt: The Dueling Banjo']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2872,9 +2872,9 @@ Transcription:,Let's do this!,,Responses:,['Taunt: Skullcracker']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_int_05,,Events:,['eng_taunt_dosido_intro_rand']
-Full Path:,sound/vo/taunts/engy/eng_taunt_int_05.mp3,,Scenes:,['scenes/player/engineer/low/taunt_dosido_intro01.vcd']
-Transcription:,Let's do this.,,Responses:,['Taunt: Square Dance']
+Filename:,eng_taunt_int_05,,Events:,"['eng_taunt_dosido_intro_rand', 'tex_support_voice_intro']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_int_05.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_dosido_intro01.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support.vcd']"
+Transcription:,Let's do this.,,Responses:,"['Taunt: Square Dance', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2896,9 +2896,9 @@ Transcription:,Alright.,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Neck 
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,eng_taunt_int_12,,Events:,['eng_taunt_flip_random_flipflipantic']
-Full Path:,sound/vo/taunts/engy/eng_taunt_int_12.mp3,,Scenes:,['scenes/player/engineer/low/flip_success_receiver1.vcd']
-Transcription:,Alright...,,Responses:,"[""Taunt: Flippin' Awesome""]"
+Filename:,eng_taunt_int_12,,Events:,"['eng_taunt_flip_random_flipflipantic', 'tex_support_voice_intro']"
+Full Path:,sound/vo/taunts/engy/eng_taunt_int_12.mp3,,Scenes:,"['scenes/player/engineer/low/flip_success_receiver1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support.vcd']"
+Transcription:,Alright...,,Responses:,"[""Taunt: Flippin' Awesome"", 'Taunt: Tex Support']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -3107,14 +3107,14 @@ Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,taunt_engineer_lounge_toolbox_close,,Events:,['engy_taunt_killertime_6_close']
-Full Path:,sound/vo/taunts/engy/taunt_engineer_lounge_toolbox_close.mp3,,Scenes:,['scenes/player/engineer/low/taunt_killer_time_outro.vcd']
-Transcription:,[electric crackling and clanking],,Responses:,['Taunt: Rancho Relaxo']
+Full Path:,sound/vo/taunts/engy/taunt_engineer_lounge_toolbox_close.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_outro.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd']"
+Transcription:,[electric crackling and clanking],,Responses:,"['Taunt: Rancho Relaxo', 'Taunt: Tex Support']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
 Filename:,taunt_engineer_lounge_toolbox_open,,Events:,['engy_taunt_killertime_2_open']
-Full Path:,sound/vo/taunts/engy/taunt_engineer_lounge_toolbox_open.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/spy/low/taunt_the_travel_agent.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_intro.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_outro.vcd']"
-Transcription:,[steam hissing and gears clanking],,Responses:,"['Taunt: Rancho Relaxo', 'Taunt: Tailored Terminal', 'Taunt: The Travel Agent']"
+Full Path:,sound/vo/taunts/engy/taunt_engineer_lounge_toolbox_open.mp3,,Scenes:,"['scenes/player/engineer/low/taunt_killer_time_intro.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support.vcd', 'scenes/workshop/player/spy/low/taunt_the_travel_agent.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_intro.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_outro.vcd']"
+Transcription:,[steam hissing and gears clanking],,Responses:,"['Taunt: Rancho Relaxo', 'Taunt: Tailored Terminal', 'Taunt: Tex Support', 'Taunt: The Travel Agent']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -3448,9 +3448,9 @@ Transcription:,Yeeee-haw!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: Th
 Your Line:,,,Rules:,['PlayerMatchWinCompEngineer']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsEngineer', '40PercentChance']]"
 
-Filename:,cm_engie_matchwon_03,,Events:,"['cm_engie_matchwon_03', 'engineer_taunt_bumpkins_banjo_engineer_outro']"
-Full Path:,sound/vo/compmode/cm_engie_matchwon_03.mp3,,Scenes:,"['scenes/player/engineer/low/cm_engie_matchwon_03.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd']"
-Transcription:,Done and done!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: The Dueling Banjo']"
+Filename:,cm_engie_matchwon_03,,Events:,"['cm_engie_matchwon_03', 'engineer_taunt_bumpkins_banjo_engineer_outro', 'tex_support_voice_outro']"
+Full Path:,sound/vo/compmode/cm_engie_matchwon_03.mp3,,Scenes:,"['scenes/player/engineer/low/cm_engie_matchwon_03.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd']"
+Transcription:,Done and done!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: Tex Support', 'Taunt: The Dueling Banjo']"
 Your Line:,,,Rules:,['PlayerMatchWinCompEngineer']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsEngineer', '40PercentChance']]"
 
@@ -3466,9 +3466,9 @@ Transcription:,Yehaw!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: The Du
 Your Line:,,,Rules:,['PlayerMatchWinCompEngineer']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsEngineer', '40PercentChance']]"
 
-Filename:,cm_engie_matchwon_06,,Events:,"['cm_engie_matchwon_06', 'engineer_taunt_bumpkins_banjo_engineer_outro']"
-Full Path:,sound/vo/compmode/cm_engie_matchwon_06.mp3,,Scenes:,"['scenes/player/engineer/low/cm_engie_matchwon_06.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd']"
-Transcription:,Now that's how it's done!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: The Dueling Banjo']"
+Filename:,cm_engie_matchwon_06,,Events:,"['cm_engie_matchwon_06', 'engineer_taunt_bumpkins_banjo_engineer_outro', 'tex_support_voice_outro']"
+Full Path:,sound/vo/compmode/cm_engie_matchwon_06.mp3,,Scenes:,"['scenes/player/engineer/low/cm_engie_matchwon_06.vcd', 'scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd']"
+Transcription:,Now that's how it's done!,,Responses:,"['PlayerMatchWinCompEngineer', 'Taunt: Tex Support', 'Taunt: The Dueling Banjo']"
 Your Line:,,,Rules:,['PlayerMatchWinCompEngineer']
 ,,,Criteria:,"[['ConceptPlayerMatchOverComp', 'PlayerOnWinningTeam', 'IsEngineer', '40PercentChance']]"
 
@@ -3952,9 +3952,9 @@ Transcription:,"Son, I never said this to anybody before, but I am damn proud of
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,cm_engie_summary_callout_05,,Events:,"['engineer.comprankup', 'engineer.compsummaryscreenoutlier']"
-Full Path:,sound/vo/compmode/cm_engie_summary_callout_05.mp3,,Scenes:,[]
-Transcription:,Now that is real nice!,,Responses:,[]
+Filename:,cm_engie_summary_callout_05,,Events:,"['engineer.comprankup', 'engineer.compsummaryscreenoutlier', 'tex_support_voice_coffee_b']"
+Full Path:,sound/vo/compmode/cm_engie_summary_callout_05.mp3,,Scenes:,['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd']
+Transcription:,Now that is real nice!,,Responses:,['Taunt: Tex Support']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

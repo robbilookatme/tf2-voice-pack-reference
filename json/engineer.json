@@ -517,10 +517,12 @@
         ],
         "events": [
             "cm_engie_matchwon_03",
-            "engineer_taunt_bumpkins_banjo_engineer_outro"
+            "engineer_taunt_bumpkins_banjo_engineer_outro",
+            "tex_support_voice_outro"
         ],
         "responses": [
             "PlayerMatchWinCompEngineer",
+            "Taunt: Tex Support",
             "Taunt: The Dueling Banjo"
         ],
         "rules": [
@@ -528,7 +530,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/cm_engie_matchwon_03.vcd",
-            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd"
+            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd"
         ],
         "state": "used",
         "transcript": "Done and done!"
@@ -603,10 +606,12 @@
         ],
         "events": [
             "cm_engie_matchwon_06",
-            "engineer_taunt_bumpkins_banjo_engineer_outro"
+            "engineer_taunt_bumpkins_banjo_engineer_outro",
+            "tex_support_voice_outro"
         ],
         "responses": [
             "PlayerMatchWinCompEngineer",
+            "Taunt: Tex Support",
             "Taunt: The Dueling Banjo"
         ],
         "rules": [
@@ -614,7 +619,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/cm_engie_matchwon_06.vcd",
-            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd"
+            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_outro.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd"
         ],
         "state": "used",
         "transcript": "Now that's how it's done!"
@@ -2743,11 +2749,16 @@
         "criteria": [],
         "events": [
             "engineer.comprankup",
-            "engineer.compsummaryscreenoutlier"
+            "engineer.compsummaryscreenoutlier",
+            "tex_support_voice_coffee_b"
         ],
-        "responses": [],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
         "rules": [],
-        "scenes": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd"
+        ],
         "state": "used",
         "transcript": "Now that is real nice!"
     },
@@ -3890,12 +3901,14 @@
         ],
         "events": [
             "engineer.cheers03",
-            "engineer_taunt_flag"
+            "engineer_taunt_flag",
+            "tex_support_voice_error_c"
         ],
         "responses": [
             "PlayerCheersEngineer",
             "PlayerKilledCapperEngineer",
-            "Taunt: Flying Colors"
+            "Taunt: Flying Colors",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "PlayerCheersEngineer",
@@ -3903,7 +3916,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/42.vcd",
-            "scenes/workshop/player/engineer/low/taunt_flying_colors.vcd"
+            "scenes/workshop/player/engineer/low/taunt_flying_colors.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "Job well done!"
@@ -7132,10 +7146,12 @@
         ],
         "events": [
             "engineer_gunslingerpunch02",
-            "engineer_taunt_texan_trickshot_engineer_gunslingerpunch02"
+            "engineer_taunt_texan_trickshot_engineer_gunslingerpunch02",
+            "tex_support_voice_error_c"
         ],
         "responses": [
             "EngySwingFistStart",
+            "Taunt: Tex Support",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -7143,6 +7159,7 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/3590.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
         ],
         "state": "used",
@@ -7254,16 +7271,19 @@
             ]
         ],
         "events": [
-            "engineer_gunslingertriplepunchfinal03"
+            "engineer_gunslingertriplepunchfinal03",
+            "tex_support_voice_error_b"
         ],
         "responses": [
-            "EngySwingFist"
+            "EngySwingFist",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "EngySwingFist"
         ],
         "scenes": [
-            "scenes/player/engineer/low/3592.vcd"
+            "scenes/player/engineer/low/3592.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "Aargh!"
@@ -8087,11 +8107,13 @@
         ],
         "events": [
             "engie_taunt_commending_clap_b",
-            "engineer.laughevil01"
+            "engineer.laughevil01",
+            "tex_support_voice_error_c"
         ],
         "responses": [
             "PlayerKilledForRevengeEngineer",
             "Taunt: Commending Clap",
+            "Taunt: Tex Support",
             "Taunt: Yeti Punch"
         ],
         "rules": [
@@ -8100,7 +8122,8 @@
         "scenes": [
             "scenes/player/engineer/low/100.vcd",
             "scenes/player/engineer/low/taunt_yetipunch.vcd",
-            "scenes/workshop/player/engineer/low/taunt_commending_clap.vcd"
+            "scenes/workshop/player/engineer/low/taunt_commending_clap.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "(Evil Laughter 1)"
@@ -8734,12 +8757,14 @@
         "events": [
             "engineer_meleedare01",
             "engineer_taunt_bumpkins_banjo_intro",
-            "engineer_taunt_bumpkins_banjo_yells"
+            "engineer_taunt_bumpkins_banjo_yells",
+            "tex_support_voice_intro"
         ],
         "responses": [
             "InvulnerableSpeechEngineer",
             "MeleeDareCombatEngineer",
             "MeleeDareEngineer",
+            "Taunt: Tex Support",
             "Taunt: The Dueling Banjo"
         ],
         "rules": [
@@ -8752,7 +8777,8 @@
             "scenes/player/engineer/low/3619.vcd",
             "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd",
             "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd",
-            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd"
+            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd"
         ],
         "state": "used",
         "transcript": "Let's do this Texas style."
@@ -10640,11 +10666,13 @@
             ]
         ],
         "events": [
-            "engineer.negativevocalization03"
+            "engineer.negativevocalization03",
+            "tex_support_voice_error_a"
         ],
         "responses": [
             "PlayerLostPointEngineer",
             "PlayerNegativeEngineer",
+            "Taunt: Tex Support",
             "Taunt: Unleashed Rage"
         ],
         "rules": [
@@ -10653,6 +10681,7 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/119.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd"
         ],
         "state": "used",
@@ -10852,18 +10881,21 @@
             ]
         ],
         "events": [
-            "engineer.negativevocalization10"
+            "engineer.negativevocalization10",
+            "tex_support_voice_error_b"
         ],
         "responses": [
             "PlayerLostPointEngineer",
-            "PlayerNegativeEngineer"
+            "PlayerNegativeEngineer",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "PlayerLostPointEngineer",
             "PlayerNegativeEngineer"
         ],
         "scenes": [
-            "scenes/player/engineer/low/1341.vcd"
+            "scenes/player/engineer/low/1341.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "Dagnabit, damnit!"
@@ -10881,11 +10913,13 @@
             ]
         ],
         "events": [
-            "engineer.negativevocalization11"
+            "engineer.negativevocalization11",
+            "tex_support_voice_error_b"
         ],
         "responses": [
             "PlayerLostPointEngineer",
             "PlayerNegativeEngineer",
+            "Taunt: Tex Support",
             "Taunt: Unleashed Rage"
         ],
         "rules": [
@@ -10894,6 +10928,7 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/1342.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd",
             "scenes/workshop/player/engineer/low/taunt_unleashed_rage.vcd"
         ],
         "state": "used",
@@ -11433,12 +11468,14 @@
         "events": [
             "engineer.explosiondeath",
             "engineer.painsharp02",
-            "taunt_burstchester_engineer_pain"
+            "taunt_burstchester_engineer_pain",
+            "tex_support_voice_error_a"
         ],
         "responses": [
             "PlayerPainEngineer",
             "PlayerStillOnFireEngineer",
-            "Taunt: Burstchester"
+            "Taunt: Burstchester",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "PlayerPainEngineer",
@@ -11447,7 +11484,8 @@
         "scenes": [
             "scenes/player/engineer/low/137.vcd",
             "scenes/player/engineer/low/1931.vcd",
-            "scenes/workshop/player/engineer/low/taunt_burstchester.vcd"
+            "scenes/workshop/player/engineer/low/taunt_burstchester.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "(Grunt 2)"
@@ -11618,18 +11656,21 @@
         "events": [
             "engineer.explosiondeath",
             "engineer.painsharp08",
-            "taunt_burstchester_engineer_pain"
+            "taunt_burstchester_engineer_pain",
+            "tex_support_voice_error_a"
         ],
         "responses": [
             "PlayerPainEngineer",
-            "Taunt: Burstchester"
+            "Taunt: Burstchester",
+            "Taunt: Tex Support"
         ],
         "rules": [
             "PlayerPainEngineer"
         ],
         "scenes": [
             "scenes/player/engineer/low/1253.vcd",
-            "scenes/workshop/player/engineer/low/taunt_burstchester.vcd"
+            "scenes/workshop/player/engineer/low/taunt_burstchester.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
         ],
         "state": "used",
         "transcript": "(Grunt 8)"
@@ -13406,11 +13447,13 @@
         ],
         "events": [
             "engineer.taunts01",
-            "engineer_taunt_texan_trickshot_engineer_taunts05"
+            "engineer_taunt_texan_trickshot_engineer_taunts05",
+            "engineer_taunt_the_easy_breeze"
         ],
         "responses": [
             "AcceptedDuelEngineer",
             "MeleeDareCombatEngineer",
+            "Taunt: No Sweat!",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -13420,7 +13463,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/163.vcd",
-            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
+            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "I'm gonna beat you like a rented mule, boy."
@@ -13438,10 +13482,12 @@
         ],
         "events": [
             "engineer.taunts02",
-            "engineer_taunt_texan_trickshot_engineer_taunts05"
+            "engineer_taunt_texan_trickshot_engineer_taunts05",
+            "engineer_taunt_the_easy_breeze"
         ],
         "responses": [
             "PlayerKilledForRevengeEngineer",
+            "Taunt: No Sweat!",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -13449,7 +13495,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/164.vcd",
-            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
+            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "You ladies shoulda' oughta' brought some menfolk with ya."
@@ -13476,11 +13523,13 @@
         ],
         "events": [
             "engineer.taunts03",
-            "engineer_taunt_texan_trickshot_engineer_taunts05"
+            "engineer_taunt_texan_trickshot_engineer_taunts05",
+            "engineer_taunt_the_easy_breeze"
         ],
         "responses": [
             "AcceptedDuelEngineer",
             "MeleeDareCombatEngineer",
+            "Taunt: No Sweat!",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -13490,7 +13539,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/166.vcd",
-            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
+            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "I'm gonna tear you down, junior!"
@@ -13570,10 +13620,12 @@
         ],
         "events": [
             "engineer.taunts05",
-            "engineer_taunt_texan_trickshot_engineer_taunts05"
+            "engineer_taunt_texan_trickshot_engineer_taunts05",
+            "engineer_taunt_the_easy_breeze"
         ],
         "responses": [
             "EngyCritsReady",
+            "Taunt: No Sweat!",
             "Taunt: Texan Trickshot"
         ],
         "rules": [
@@ -13585,7 +13637,8 @@
         ],
         "scenes": [
             "scenes/player/engineer/low/167.vcd",
-            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd"
+            "scenes/workshop/player/engineer/low/taunt_texan_trickshot.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "You're all about to have a real bad day!"
@@ -14302,11 +14355,13 @@
         "events": [
             "engy_taunt_killertime_4_drink",
             "sniper.taunt_shooters_stake_drink",
-            "taunt.demopoopeddeckdrink"
+            "taunt.demopoopeddeckdrink",
+            "tex_support_voice_coffee_a"
         ],
         "responses": [
             "Taunt: Rancho Relaxo",
             "Taunt: Shooter's Stakeout",
+            "Taunt: Tex Support",
             "Taunt: The Drunken Sailor",
             "Taunt: The Pooped Deck"
         ],
@@ -14317,6 +14372,7 @@
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a1.vcd",
             "scenes/workshop/player/demoman/low/taunt_the_pooped_deck_a2.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
             "scenes/workshop/player/sniper/low/tauntshooters_stakeout.vcd"
         ],
         "state": "used",
@@ -14339,16 +14395,19 @@
         "criteria": [],
         "events": [
             "engineer_taunt_cheers",
+            "engineer_taunt_the_easy_breeze_yawn",
             "engy_taunt_killertime_4_3_ahhh"
         ],
         "responses": [
             "Taunt: Cheers!",
+            "Taunt: No Sweat!",
             "Taunt: Rancho Relaxo"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/engineer/low/taunt_killer_time_intro.vcd",
-            "scenes/workshop/player/engineer/low/taunt_cheers.vcd"
+            "scenes/workshop/player/engineer/low/taunt_cheers.vcd",
+            "scenes/workshop/player/engineer/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Ahhhh!"
@@ -15257,12 +15316,14 @@
         "criteria": [],
         "events": [
             "eng_taunt_dosido_start_rand",
-            "eng_taunt_flip_random_waiting"
+            "eng_taunt_flip_random_waiting",
+            "tex_support_voice_coffee_b"
         ],
         "responses": [
             "Taunt: Flippin' Awesome",
             "Taunt: Mannrobics",
             "Taunt: Square Dance",
+            "Taunt: Tex Support",
             "Taunt: The Victory Lap"
         ],
         "rules": [],
@@ -15271,7 +15332,8 @@
             "scenes/player/engineer/low/taunt_aerobic_b.vcd",
             "scenes/player/engineer/low/taunt_dosido_dance00.vcd",
             "scenes/player/engineer/low/taunt_dosido_dance01.vcd",
-            "scenes/player/engineer/low/taunt_vehicle_allclass.vcd"
+            "scenes/player/engineer/low/taunt_vehicle_allclass.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd"
         ],
         "state": "used",
         "transcript": "Giddyup!"
@@ -15280,14 +15342,17 @@
         "base_name": "eng_taunt_flip_end_04",
         "criteria": [],
         "events": [
-            "eng_taunt_flip_random_flipthrowantic"
+            "eng_taunt_flip_random_flipthrowantic",
+            "tex_support_voice_coffee_b"
         ],
         "responses": [
-            "Taunt: Flippin' Awesome"
+            "Taunt: Flippin' Awesome",
+            "Taunt: Tex Support"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/engineer/low/flip_success_initiator1.vcd"
+            "scenes/player/engineer/low/flip_success_initiator1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd"
         ],
         "state": "used",
         "transcript": "Giddyup!"
@@ -15383,12 +15448,14 @@
             "engineer_bucking_bronco_taunt_start",
             "engineer_bucking_bronco_taunt_yells_short",
             "engineer_taunt_bumpkins_banjo_yells",
-            "taunt_killer_joke_engineer"
+            "taunt_killer_joke_engineer",
+            "tex_support_voice_coffee_b"
         ],
         "responses": [
             "Taunt: Bucking Bronco",
             "Taunt: Flippin' Awesome",
             "Taunt: Killer Joke",
+            "Taunt: Tex Support",
             "Taunt: The Dueling Banjo"
         ],
         "rules": [],
@@ -15398,7 +15465,8 @@
             "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd",
             "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_fast.vcd",
             "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo_slow.vcd",
-            "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd"
+            "scenes/workshop/player/engineer/low/taunt_killer_joke.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd"
         ],
         "state": "used",
         "transcript": "Woooo!"
@@ -15591,12 +15659,14 @@
             "engineer.scardy_cat_b",
             "engy_taunt_neck_snap_05",
             "taunt_burstchester_engineer_02",
-            "taunt_yeti_engineer"
+            "taunt_yeti_engineer",
+            "tex_support_voice_coffee_b"
         ],
         "responses": [
             "Taunt: Burstchester",
             "Taunt: Neck Snap",
             "Taunt: Skullcracker",
+            "Taunt: Tex Support",
             "Taunt: The Scaredy-Cat!",
             "Taunt: Yeti Smash"
         ],
@@ -15606,6 +15676,7 @@
             "scenes/player/engineer/low/yeti_taunt.vcd",
             "scenes/workshop/player/engineer/low/taunt_burstchester.vcd",
             "scenes/workshop/player/engineer/low/taunt_neck_snap.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
             "scenes/workshop/player/engineer/low/taunt_the_scaredycat.vcd"
         ],
         "state": "used",
@@ -15658,16 +15729,19 @@
         "criteria": [],
         "events": [
             "eng_taunt_flip_random_waiting",
-            "engineer_taunt_bumpkins_banjo_intro"
+            "engineer_taunt_bumpkins_banjo_intro",
+            "tex_support_voice_intro"
         ],
         "responses": [
             "Taunt: Flippin' Awesome",
+            "Taunt: Tex Support",
             "Taunt: The Dueling Banjo"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/engineer/low/flip_start.vcd",
-            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd"
+            "scenes/workshop/player/engineer/low/taunt_bumpkins_banjo.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd"
         ],
         "state": "used",
         "transcript": "Let's do this!"
@@ -15692,14 +15766,17 @@
         "base_name": "eng_taunt_int_05",
         "criteria": [],
         "events": [
-            "eng_taunt_dosido_intro_rand"
+            "eng_taunt_dosido_intro_rand",
+            "tex_support_voice_intro"
         ],
         "responses": [
-            "Taunt: Square Dance"
+            "Taunt: Square Dance",
+            "Taunt: Tex Support"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/engineer/low/taunt_dosido_intro01.vcd"
+            "scenes/player/engineer/low/taunt_dosido_intro01.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd"
         ],
         "state": "used",
         "transcript": "Let's do this."
@@ -15761,14 +15838,17 @@
         "base_name": "eng_taunt_int_12",
         "criteria": [],
         "events": [
-            "eng_taunt_flip_random_flipflipantic"
+            "eng_taunt_flip_random_flipflipantic",
+            "tex_support_voice_intro"
         ],
         "responses": [
-            "Taunt: Flippin' Awesome"
+            "Taunt: Flippin' Awesome",
+            "Taunt: Tex Support"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/engineer/low/flip_success_receiver1.vcd"
+            "scenes/player/engineer/low/flip_success_receiver1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd"
         ],
         "state": "used",
         "transcript": "Alright..."
@@ -16427,11 +16507,13 @@
             "engy_taunt_killertime_6_close"
         ],
         "responses": [
-            "Taunt: Rancho Relaxo"
+            "Taunt: Rancho Relaxo",
+            "Taunt: Tex Support"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/engineer/low/taunt_killer_time_outro.vcd"
+            "scenes/player/engineer/low/taunt_killer_time_outro.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_outro.vcd"
         ],
         "state": "used",
         "transcript": "[electric crackling and clanking]"
@@ -16445,11 +16527,13 @@
         "responses": [
             "Taunt: Rancho Relaxo",
             "Taunt: Tailored Terminal",
+            "Taunt: Tex Support",
             "Taunt: The Travel Agent"
         ],
         "rules": [],
         "scenes": [
             "scenes/player/engineer/low/taunt_killer_time_intro.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
             "scenes/workshop/player/spy/low/taunt_the_travel_agent.vcd",
             "scenes/workshop/player/spy/low/taunttailored_terminal_intro.vcd",
             "scenes/workshop/player/spy/low/taunttailored_terminal_outro.vcd"

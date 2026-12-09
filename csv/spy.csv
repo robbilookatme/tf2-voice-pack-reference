@@ -1108,9 +1108,9 @@ Transcription:,Place a Teleporter here.,,Responses:,['PlayerTeleporterHereSpy']
 Your Line:,,,Rules:,['PlayerTeleporterHereSpy']
 ,,,Criteria:,"[['ConceptPlayerTeleporterHere', 'IsSpy']]"
 
-Filename:,spy_negativevocalization01,,Events:,"['spy.negativevocalization01', 'spy_taunt_tailore_terminal_a2_01', 'spy_taunt_tuefort_tango_outro_b', 'taunt_burstchester_spy_01']"
-Full Path:,sound/vo/spy_negativevocalization01.mp3,,Scenes:,"['scenes/player/spy/low/792.vcd', 'scenes/workshop/player/spy/low/taunt_burstchester.vcd', 'scenes/workshop/player/spy/low/taunt_tuefort_tango_outro.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_a2.vcd']"
-Transcription:,Ugh...,,Responses:,"['PlayerLostPointSpy', 'PlayerNegativeSpy', 'Taunt: Burstchester', 'Taunt: Tailored Terminal', 'Taunt: Teufort Tango']"
+Filename:,spy_negativevocalization01,,Events:,"['spy.negativevocalization01', 'spy_taunt_tailore_terminal_a2_01', 'spy_taunt_the_easy_breeze_yawn', 'spy_taunt_tuefort_tango_outro_b', 'taunt_burstchester_spy_01']"
+Full Path:,sound/vo/spy_negativevocalization01.mp3,,Scenes:,"['scenes/player/spy/low/792.vcd', 'scenes/workshop/player/spy/low/taunt_burstchester.vcd', 'scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/spy/low/taunt_tuefort_tango_outro.vcd', 'scenes/workshop/player/spy/low/taunttailored_terminal_a2.vcd']"
+Transcription:,Ugh...,,Responses:,"['PlayerLostPointSpy', 'PlayerNegativeSpy', 'Taunt: Burstchester', 'Taunt: No Sweat!', 'Taunt: Tailored Terminal', 'Taunt: Teufort Tango']"
 Your Line:,,,Rules:,"['PlayerLostPointSpy', 'PlayerNegativeSpy']"
 ,,,Criteria:,"[['ConceptPlayerLostPoint', 'IsSpy', 'IsNotDisguised', 'IsNotCloaked'], ['ConceptPlayerNegative', 'IsSpy']]"
 
@@ -2212,15 +2212,15 @@ Transcription:,Success!,,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,spy_quest_complete_easy_02,,Events:,['toughbreak_win_contract_spy']
-Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_02.mp3,,Scenes:,[]
-Transcription:,Too easy!,,Responses:,[]
+Filename:,spy_quest_complete_easy_02,,Events:,"['spy_taunt_the_easy_breeze', 'toughbreak_win_contract_spy']"
+Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_02.mp3,,Scenes:,['scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd']
+Transcription:,Too easy!,,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,spy_quest_complete_easy_03,,Events:,['toughbreak_win_contract_spy']
-Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_03.mp3,,Scenes:,[]
-Transcription:,"For someone else, that might have been a challenge!",,Responses:,[]
+Filename:,spy_quest_complete_easy_03,,Events:,"['spy_taunt_the_easy_breeze', 'toughbreak_win_contract_spy']"
+Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_03.mp3,,Scenes:,['scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd']
+Transcription:,"For someone else, that might have been a challenge!",,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -2236,9 +2236,9 @@ Transcription:,Another successful mission!,,Responses:,[]
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,spy_quest_complete_easy_07,,Events:,['toughbreak_win_contract_spy']
-Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_07.mp3,,Scenes:,[]
-Transcription:,"Another day, another back with a gaping stab wound!",,Responses:,[]
+Filename:,spy_quest_complete_easy_07,,Events:,"['spy_taunt_the_easy_breeze', 'toughbreak_win_contract_spy']"
+Full Path:,sound/vo/toughbreak/spy_quest_complete_easy_07.mp3,,Scenes:,['scenes/workshop/player/spy/low/taunt_the_easy_breeze.vcd']
+Transcription:,"Another day, another back with a gaping stab wound!",,Responses:,['Taunt: No Sweat!']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

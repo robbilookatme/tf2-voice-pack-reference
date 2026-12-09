@@ -1,4 +1,21 @@
 {
+    "sound/aitems/taunts/tex_support/keyboard4_clicks.wav": {
+        "base_name": "keyboard4_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "missing",
+        "transcript": ""
+    },
     "sound/items/ammo_pickup.wav": {
         "base_name": "ammo_pickup",
         "criteria": [],
@@ -1775,6 +1792,173 @@
         "scenes": [],
         "state": "used",
         "transcript": "[Helicopter engine]"
+    },
+    "sound/items/taunts/tex_support/keyboard1_clicks.wav": {
+        "base_name": "keyboard1_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard2_clicks.wav": {
+        "base_name": "keyboard2_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard3_clicks.wav": {
+        "base_name": "keyboard3_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard4_clicks.wav": {
+        "base_name": "keyboard4_clicks",
+        "criteria": [],
+        "events": [],
+        "responses": [],
+        "rules": [],
+        "scenes": [],
+        "state": "unused",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard5_clicks.wav": {
+        "base_name": "keyboard5_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard6_clicks.wav": {
+        "base_name": "keyboard6_clicks",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_single"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard7_clicks_enter.wav": {
+        "base_name": "keyboard7_clicks_enter",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_enter"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard_fast1_1second.wav": {
+        "base_name": "keyboard_fast1_1second",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_1second"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard_fast2_1second.wav": {
+        "base_name": "keyboard_fast2_1second",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_1second"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
+    },
+    "sound/items/taunts/tex_support/keyboard_fast3_1second.wav": {
+        "base_name": "keyboard_fast3_1second",
+        "criteria": [],
+        "events": [
+            "tex_support_keyboard_1second"
+        ],
+        "responses": [
+            "Taunt: Tex Support"
+        ],
+        "rules": [],
+        "scenes": [
+            "scenes/workshop/player/engineer/low/taunt_tex_support.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd",
+            "scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd"
+        ],
+        "state": "used",
+        "transcript": ""
     },
     "sound/items/tf_music_upgrade_machine.wav": {
         "base_name": "tf_music_upgrade_machine",

@@ -1,3 +1,9 @@
+Filename:,keyboard4_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/aitems/taunts/tex_support/keyboard4_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+Missing?,,,Criteria:,[]
+
 Filename:,ammo_pickup,,Events:,"['basecombatcharacter.ammopickup', 'player.pickupweapon']"
 Full Path:,sound/items/ammo_pickup.wav,,Scenes:,[]
 Transcription:,,,Responses:,[]
@@ -859,6 +865,66 @@ Your Line:,,,Rules:,[]
 Filename:,spy.travel_agent_helicopter_loop,,Events:,['spy.travel_agent_helicopter_loop']
 Full Path:,sound/items/taunts/spy_travel_agent/spy.travel_agent_helicopter_loop.wav,,Scenes:,[]
 Transcription:,[Helicopter engine],,Responses:,[]
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard1_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/items/taunts/tex_support/keyboard1_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard2_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/items/taunts/tex_support/keyboard2_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard3_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/items/taunts/tex_support/keyboard3_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard4_clicks,,Events:,[]
+Full Path:,sound/items/taunts/tex_support/keyboard4_clicks.wav,,Scenes:,[]
+Transcription:,,,Responses:,[]
+Your Line:,,,Rules:,[]
+Unused?,,,Criteria:,[]
+
+Filename:,keyboard5_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/items/taunts/tex_support/keyboard5_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard6_clicks,,Events:,['tex_support_keyboard_single']
+Full Path:,sound/items/taunts/tex_support/keyboard6_clicks.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard7_clicks_enter,,Events:,['tex_support_keyboard_enter']
+Full Path:,sound/items/taunts/tex_support/keyboard7_clicks_enter.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard_fast1_1second,,Events:,['tex_support_keyboard_1second']
+Full Path:,sound/items/taunts/tex_support/keyboard_fast1_1second.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard_fast2_1second,,Events:,['tex_support_keyboard_1second']
+Full Path:,sound/items/taunts/tex_support/keyboard_fast2_1second.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
+Your Line:,,,Rules:,[]
+,,,Criteria:,[]
+
+Filename:,keyboard_fast3_1second,,Events:,['tex_support_keyboard_1second']
+Full Path:,sound/items/taunts/tex_support/keyboard_fast3_1second.wav,,Scenes:,"['scenes/workshop/player/engineer/low/taunt_tex_support.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a1.vcd', 'scenes/workshop/player/engineer/low/taunt_tex_support_a2.vcd']"
+Transcription:,,,Responses:,['Taunt: Tex Support']
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

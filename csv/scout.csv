@@ -1660,9 +1660,9 @@ Transcription:,This is a real frickin' embarrassment!,,Responses:,"['PlayerJeers
 Your Line:,,,Rules:,"['PlayerJeersScout', 'PlayerSuddenDeathScout']"
 ,,,Criteria:,"[['ConceptPlayerJeers', 'IsScout'], ['ConceptPlayerSuddenDeathStart', 'IsScout']]"
 
-Filename:,scout_laughevil01,,Events:,"['scout.laughevil01', 'scout_taunt_the_final_score_scout_scout_laughevil01', 'taunt_killer_signature_scout_intro']"
-Full Path:,sound/vo/scout_laughevil01.mp3,,Scenes:,"['scenes/workshop/player/scout/low/taunt_the_final_score.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
-Transcription:,Evil laugh,,Responses:,"['Taunt: The Final Score', 'Taunt: The Killer Signature']"
+Filename:,scout_laughevil01,,Events:,"['scout.laughevil01', 'scout_taunt_the_easy_breeze_laugh', 'scout_taunt_the_final_score_scout_scout_laughevil01', 'taunt_killer_signature_scout_intro']"
+Full Path:,sound/vo/scout_laughevil01.mp3,,Scenes:,"['scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/scout/low/taunt_the_final_score.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
+Transcription:,Evil laugh,,Responses:,"['Taunt: No Sweat!', 'Taunt: The Final Score', 'Taunt: The Killer Signature']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
@@ -1672,9 +1672,9 @@ Transcription:,(Evil laughter),,Responses:,['KilledPlayerManyScout']
 Your Line:,,,Rules:,['KilledPlayerManyScout']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'IsManyRecentKills', '30PercentChance', 'IsWeaponPrimary', 'KilledPlayerDelay', 'ScoutNotKillSpeech', 'IsScout', 'AppliesContext:ScoutKillSpeech:1:5']]"
 
-Filename:,scout_laughevil03,,Events:,"['scout.laughevil03', 'taunt_killer_signature_scout_intro']"
-Full Path:,sound/vo/scout_laughevil03.mp3,,Scenes:,"['scenes/player/scout/low/1298.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
-Transcription:,Evil laugh,,Responses:,"['PlayerTauntsScout', 'Taunt: The Killer Signature']"
+Filename:,scout_laughevil03,,Events:,"['scout.laughevil03', 'scout_taunt_the_easy_breeze_laugh', 'taunt_killer_signature_scout_intro']"
+Full Path:,sound/vo/scout_laughevil03.mp3,,Scenes:,"['scenes/player/scout/low/1298.vcd', 'scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
+Transcription:,Evil laugh,,Responses:,"['PlayerTauntsScout', 'Taunt: No Sweat!', 'Taunt: The Killer Signature']"
 Your Line:,,,Rules:,['PlayerPositiveScout']
 ,,,Criteria:,"[['ConceptPlayerPositive', 'IsScout']]"
 
@@ -3766,21 +3766,21 @@ Transcription:,"Yeah, well dat's what happens when you're a genius.",,Responses:
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,scout_taunt_nun_63,,Events:,"['scout_taunt_batman_2_yawn', 'taunt_killer_signature_scout_intro']"
-Full Path:,sound/vo/taunts/scout/scout_taunt_nun_63.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
-Transcription:,"[yawns] ""I'm a death machine.""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: The Killer Signature']"
+Filename:,scout_taunt_nun_63,,Events:,"['scout_taunt_batman_2_yawn', 'scout_taunt_the_easy_breeze_yawn', 'taunt_killer_signature_scout_intro']"
+Full Path:,sound/vo/taunts/scout/scout_taunt_nun_63.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
+Transcription:,"[yawns] ""I'm a death machine.""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: No Sweat!', 'Taunt: The Killer Signature']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,scout_taunt_nun_65,,Events:,"['scout_taunt_batman_2_yawn', 'taunt_killer_signature_scout_intro', 'taunt_scout_chairholder_loop_c', 'taunt_scout_showrunners_spirit_voice_b']"
-Full Path:,sound/vo/taunts/scout/scout_taunt_nun_65.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_chairholder.vcd', 'scenes/workshop/player/scout/low/taunt_showrunners_spirit.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
-Transcription:,"[yawns] ""Oh yeah. I'm da best.""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: Chairholder', ""Taunt: Showrunner's Spirit"", 'Taunt: The Killer Signature']"
+Filename:,scout_taunt_nun_65,,Events:,"['scout_taunt_batman_2_yawn', 'scout_taunt_the_easy_breeze_yawn', 'taunt_killer_signature_scout_intro', 'taunt_scout_chairholder_loop_c', 'taunt_scout_showrunners_spirit_voice_b']"
+Full Path:,sound/vo/taunts/scout/scout_taunt_nun_65.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_chairholder.vcd', 'scenes/workshop/player/scout/low/taunt_showrunners_spirit.vcd', 'scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd', 'scenes/workshop/player/scout/low/taunt_the_killer_signature.vcd']"
+Transcription:,"[yawns] ""Oh yeah. I'm da best.""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: Chairholder', 'Taunt: No Sweat!', ""Taunt: Showrunner's Spirit"", 'Taunt: The Killer Signature']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 
-Filename:,scout_taunt_nun_71,,Events:,"['scout_taunt_batman_2_yawn', 'taunt_scout_chairholder_loop_c']"
-Full Path:,sound/vo/taunts/scout/scout_taunt_nun_71.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_chairholder.vcd']"
-Transcription:,"[yawns] ""Makin' it look easy here!""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: Chairholder']"
+Filename:,scout_taunt_nun_71,,Events:,"['scout_taunt_batman_2_yawn', 'scout_taunt_the_easy_breeze_yawn', 'taunt_scout_chairholder_loop_c']"
+Full Path:,sound/vo/taunts/scout/scout_taunt_nun_71.mp3,,Scenes:,"['scenes/player/scout/low/taunt_bat_man.vcd', 'scenes/workshop/player/scout/low/taunt_chairholder.vcd', 'scenes/workshop/player/scout/low/taunt_the_easy_breeze.vcd']"
+Transcription:,"[yawns] ""Makin' it look easy here!""",,Responses:,"[""Taunt: Battin' a Thousand"", 'Taunt: Chairholder', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
 

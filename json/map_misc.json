@@ -20579,7 +20579,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/freeze_ray_fire.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/freeze_ray_fire.mp3": {
         "base_name": "freeze_ray_fire",
         "criteria": [],
         "events": [],
@@ -20589,7 +20589,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/freeze_ray_fire_dist.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/freeze_ray_fire_dist.mp3": {
         "base_name": "freeze_ray_fire_dist",
         "criteria": [],
         "events": [],
@@ -20599,7 +20599,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/snowman_appear1.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/snowman_appear1.mp3": {
         "base_name": "snowman_appear1",
         "criteria": [],
         "events": [],
@@ -20609,7 +20609,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/snowman_appear2.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/snowman_appear2.mp3": {
         "base_name": "snowman_appear2",
         "criteria": [],
         "events": [],
@@ -20619,7 +20619,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/snowman_explode1.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/snowman_explode1.mp3": {
         "base_name": "snowman_explode1",
         "criteria": [],
         "events": [],
@@ -20629,7 +20629,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/snowman_explode2.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/snowman_explode2.mp3": {
         "base_name": "snowman_explode2",
         "criteria": [],
         "events": [],
@@ -20639,7 +20639,7 @@
         "state": "used",
         "transcript": ""
     },
-    "sound/mvm/sfx_coalpit_rev6/snowman_explode3.mp3": {
+    "sound/mvm/sfx_coalpit_rev7/snowman_explode3.mp3": {
         "base_name": "snowman_explode3",
         "criteria": [],
         "events": [],
