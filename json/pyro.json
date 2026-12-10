@@ -2483,33 +2483,20 @@
         "base_name": "pyro_taunt_ballon_06",
         "criteria": [],
         "events": [
-            "pyro_taunt_partytrick_1_blow"
+            "pyro_taunt_partytrick_1_blow",
+            "pyro_taunt_the_easy_breeze_yawn"
         ],
         "responses": [
+            "Taunt: No Sweat!",
             "Taunt: Party Trick"
         ],
         "rules": [],
         "scenes": [
-            "scenes/player/pyro/low/taunt_party_trick.vcd"
+            "scenes/player/pyro/low/taunt_party_trick.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "[puffing sounds]"
-    },
-    "sound/vo/taunts/pyro/pyro_taunt_ballon_06.wav": {
-        "base_name": "pyro_taunt_ballon_06",
-        "criteria": [],
-        "events": [
-            "pyro_taunt_the_easy_breeze_yawn"
-        ],
-        "responses": [
-            "Taunt: No Sweat!"
-        ],
-        "rules": [],
-        "scenes": [
-            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd"
-        ],
-        "state": "missing",
-        "transcript": ""
     },
     "sound/vo/taunts/pyro/pyro_taunt_ballon_07.mp3": {
         "base_name": "pyro_taunt_ballon_07",
@@ -4758,35 +4745,22 @@
             ]
         ],
         "events": [
-            "pyro.taunts01"
+            "pyro.taunts01",
+            "pyro_taunt_the_easy_breeze"
         ],
         "responses": [
-            "KilledPlayerMeleePyro"
+            "KilledPlayerMeleePyro",
+            "Taunt: No Sweat!"
         ],
         "rules": [
             "KilledPlayerMeleePyro"
         ],
         "scenes": [
-            "scenes/player/pyro/low/1532.vcd"
+            "scenes/player/pyro/low/1532.vcd",
+            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd"
         ],
         "state": "used",
         "transcript": "Murr hurr mphuphurrur, hurr mph phrr."
-    },
-    "sound/vo/taunts/pyro_taunts01.wav": {
-        "base_name": "pyro_taunts01",
-        "criteria": [],
-        "events": [
-            "pyro_taunt_the_easy_breeze"
-        ],
-        "responses": [
-            "Taunt: No Sweat!"
-        ],
-        "rules": [],
-        "scenes": [
-            "scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd"
-        ],
-        "state": "missing",
-        "transcript": ""
     },
     "sound/vo/taunts/pyro_taunts02.mp3": {
         "base_name": "pyro_taunts02",

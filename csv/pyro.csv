@@ -406,17 +406,11 @@ Transcription:,,,Responses:,['PyroTauntLollichop']
 Your Line:,,,Rules:,['PyroTauntPlayerLollichop']
 ,,,Criteria:,"[['ConceptPlayerTaunt', 'IsPyro', 'WeaponIsLollichop']]"
 
-Filename:,pyro_taunts01,,Events:,['pyro.taunts01']
-Full Path:,sound/vo/taunts/pyro_taunts01.mp3,,Scenes:,['scenes/player/pyro/low/1532.vcd']
-Transcription:,"Murr hurr mphuphurrur, hurr mph phrr.",,Responses:,['KilledPlayerMeleePyro']
+Filename:,pyro_taunts01,,Events:,"['pyro.taunts01', 'pyro_taunt_the_easy_breeze']"
+Full Path:,sound/vo/taunts/pyro_taunts01.mp3,,Scenes:,"['scenes/player/pyro/low/1532.vcd', 'scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd']"
+Transcription:,"Murr hurr mphuphurrur, hurr mph phrr.",,Responses:,"['KilledPlayerMeleePyro', 'Taunt: No Sweat!']"
 Your Line:,,,Rules:,['KilledPlayerMeleePyro']
 ,,,Criteria:,"[['ConceptKilledPlayer', 'KilledPlayerDelay', '30PercentChance', 'IsWeaponMelee', 'PyroNotKillSpeechMelee', 'IsPyro', 'AppliesContext:PyroKillSpeechMelee:1:10']]"
-
-Filename:,pyro_taunts01,,Events:,['pyro_taunt_the_easy_breeze']
-Full Path:,sound/vo/taunts/pyro_taunts01.wav,,Scenes:,['scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd']
-Transcription:,,,Responses:,['Taunt: No Sweat!']
-Your Line:,,,Rules:,[]
-Missing?,,,Criteria:,[]
 
 Filename:,pyro_taunts02,,Events:,['pyro.taunts02']
 Full Path:,sound/vo/taunts/pyro_taunts02.mp3,,Scenes:,['scenes/player/pyro/low/1533.vcd']
@@ -436,17 +430,11 @@ Transcription:,Ow dow how dow.,,Responses:,"['AcceptedDuelPyro', 'KilledPlayerMa
 Your Line:,,,Rules:,"['AcceptedDuelPyro', 'KilledPlayerManyPyro']"
 ,,,Criteria:,"[['ConceptIAcceptDuel', 'IsPyro'], ['ConceptKilledPlayer', 'IsManyRecentKills', '30PercentChance', 'IsWeaponPrimary', 'KilledPlayerDelay', 'PyroNotKillSpeech', 'IsPyro', 'AppliesContext:PyroKillSpeech:1:10']]"
 
-Filename:,pyro_taunt_ballon_06,,Events:,['pyro_taunt_partytrick_1_blow']
-Full Path:,sound/vo/taunts/pyro/pyro_taunt_ballon_06.mp3,,Scenes:,['scenes/player/pyro/low/taunt_party_trick.vcd']
-Transcription:,[puffing sounds],,Responses:,['Taunt: Party Trick']
+Filename:,pyro_taunt_ballon_06,,Events:,"['pyro_taunt_partytrick_1_blow', 'pyro_taunt_the_easy_breeze_yawn']"
+Full Path:,sound/vo/taunts/pyro/pyro_taunt_ballon_06.mp3,,Scenes:,"['scenes/player/pyro/low/taunt_party_trick.vcd', 'scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd']"
+Transcription:,[puffing sounds],,Responses:,"['Taunt: No Sweat!', 'Taunt: Party Trick']"
 Your Line:,,,Rules:,[]
 ,,,Criteria:,[]
-
-Filename:,pyro_taunt_ballon_06,,Events:,['pyro_taunt_the_easy_breeze_yawn']
-Full Path:,sound/vo/taunts/pyro/pyro_taunt_ballon_06.wav,,Scenes:,['scenes/workshop/player/pyro/low/taunt_the_easy_breeze.vcd']
-Transcription:,,,Responses:,['Taunt: No Sweat!']
-Your Line:,,,Rules:,[]
-Missing?,,,Criteria:,[]
 
 Filename:,pyro_taunt_ballon_07,,Events:,['pyro_taunt_partytrick_2_make']
 Full Path:,sound/vo/taunts/pyro/pyro_taunt_ballon_07.mp3,,Scenes:,['scenes/player/pyro/low/taunt_party_trick.vcd']
